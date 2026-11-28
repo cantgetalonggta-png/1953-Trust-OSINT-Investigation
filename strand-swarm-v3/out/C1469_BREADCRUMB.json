@@ -1,0 +1,27 @@
+{
+  "cycle": "C1469",
+  "date": "2026-11-28",
+  "timestamp_et": "~17:17",
+  "timestamp_mst": "~15:17",
+  "type": "process-only-negative-control",
+  "primary_docket": "1:24-cv-01204-AS",
+  "cl_last_updated": "2026-11-23 10:24 a.m.",
+  "last_known_filing": "ECF 449 (Hofbaver appeal, ~15 Oct 2026)",
+  "settlement_site_stamp": "2026-10-05",
+  "hearing": "2026-12-02 14:00 ET",
+  "nm_case": "1:26-cv-03543",
+  "nm_last_known": "waivers ECFs 16-19 (19-20 Nov)",
+  "new_entities": [],
+  "gaps_priority": [
+    "claimant_count_ratchet",
+    "28th_accounting",
+    "uncharged_sdny_inquiry",
+    "hofbaver_appeal",
+    "nm_answer_window",
+    "08047_residual"
+  ],
+  "adjacent": "Guardian/Newsmax 28 Nov Freeman CSAM/estate-release restatement + Ruzumna clarification",
+  "drive_folder_id": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "next_cycle": "C1470 later 28 Nov ET or post-2 Dec",
+  "generated_utc": "2026-11-28T22:18:24.013846Z"
+}
