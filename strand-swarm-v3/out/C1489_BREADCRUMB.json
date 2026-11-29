@@ -1,0 +1,21 @@
+{
+  "cycle": "C1489",
+  "date": "2026-11-29",
+  "timestamp_et": "~13:18",
+  "type": "post-deadline negative-control",
+  "process_only": true,
+  "cl_01204_last_updated": "2026-11-23 10:24 a.m.",
+  "last_known_filing": "ECF 449 Hofbaver interlocutory appeal / 2d Cir 26-2945 (15 Oct 2026)",
+  "settlement_site": "Oct 5 stamp / Nov 23 close / Dec 2 14:00 ET hearing",
+  "nm_03543_last_updated": "~Nov 22 / last filing Nov 20 (waivers ECFs 16-19)",
+  "08047_phv": "granted Nov 23",
+  "new_entities": [],
+  "adjacent": "Guardian/Newsmax/Capital Covered 28 Nov Freeman CSAM restatement + Ruzumna class clarification; Money Times 29 Nov $127M accounting restatement",
+  "gaps_priority": "claimant count/ratchet, 28th accounting, uncharged SDNY inquiry, Hofbaver appeal, NM answers, 08047 residual",
+  "ward_hearing": "2 Dec 2026 14:00 ET",
+  "28th_accounting": false,
+  "inquiry_uncharged": true,
+  "drive_folder": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "next": "C1490 later 29 Nov ET or post-2 Dec",
+  "memo_path": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1489-2026-11-29.md"
+}
