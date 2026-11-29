@@ -1,0 +1,15 @@
+{
+  "cycle": 1494,
+  "timestamp_utc": "2026-11-29T21:16:00Z",
+  "timestamp_et": "2026-11-29T16:16:00-05:00",
+  "type": "post-deadline negative-control process-only",
+  "status": "no new entities or material breadcrumbs",
+  "cl_01204_last_update": "2026-11-23 10:24 a.m.",
+  "last_known_filing": "ECF 449 Hofbaver interlocutory appeal 15 Oct 2026",
+  "hearing": "2026-12-02 14:00 ET",
+  "settlement_claim_closed": "2026-11-23",
+  "nm_03543_last_filing": "ECFs 16-19 waivers 19-20 Nov",
+  "gaps_priority": ["claimant count/ratchet", "28th accounting", "uncharged SDNY inquiry", "Hofbaver appeal", "NM answers", "08047 residual"],
+  "drive_folder_id": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "next": "C1495 later 29 Nov ET or post-2 Dec"
+}
