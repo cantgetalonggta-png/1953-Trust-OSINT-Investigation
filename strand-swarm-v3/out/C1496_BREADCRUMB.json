@@ -1,0 +1,17 @@
+{
+  "cycle": "C1496",
+  "timestamp_utc": "2026-11-29T23:20:00Z",
+  "timestamp_local": "2026-11-29 ~16:20 MST",
+  "type": "post-deadline negative-control process-only",
+  "cl_01204_last_updated": "2026-11-23 10:24 a.m.",
+  "last_known_filing": "ECF 449 Hofbaver interlocutory appeal (Oct 15 2026) / 2d Cir 26-2945",
+  "hearing": "2026-12-02 14:00 ET",
+  "nm_03543_status": "waivers ECFs 16-19 Nov 19-20; last updated ~Nov 22",
+  "08047_status": "PHV granted Nov 23; last updated Nov 25",
+  "new_entities": [],
+  "gaps_priority": ["claimant count/ratchet", "28th accounting", "uncharged SDNY inquiry", "Hofbaver appeal", "NM answers", "08047 residual"],
+  "adjacent": "Guardian/Newsmax/Capital Covered 28 Nov Freeman CSAM/estate-release + Ruzumna class clarification",
+  "drive_folder_id": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
+  "next": "C1497 later 29 Nov ET or post-2 Dec"
+}
