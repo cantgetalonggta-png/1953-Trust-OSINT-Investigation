@@ -1,0 +1,40 @@
+{
+  "cycle": 1473,
+  "timestamp_utc": "2026-11-29T01:18:00Z",
+  "timestamp_et": "2026-11-28T20:18:00-05:00",
+  "memo_path": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1473-2026-11-28.pdf",
+  "classification": "process-only negative-control post-Nov-23 deadline",
+  "docket_01204": {
+    "last_updated_cl": "2026-11-23 10:24 a.m.",
+    "last_known_filing": "ECF 449 (15 Oct 2026) Hofbaver interlocutory appeal from ECF 445",
+    "hearing": "2026-12-02 14:00 ET",
+    "status": "header dwell; no ECF 450+"
+  },
+  "settlement_site": {
+    "claim_deadline": "2026-11-23 23:59 EST PASSED",
+    "hearing": "2026-12-02 14:00 EST",
+    "ratchet": "35M >=40 eligible / 25M <40",
+    "administrator": "Simone K. Lelchuk"
+  },
+  "adjacent": {
+    "guardian_2026-11-28": "Freeman CSAM/estate-release concerns; Ruzumna class clarification (CSAM-only outside class)",
+    "newsmax_2026-11-28": "restatement of Dec 2 $35M final hearing"
+  },
+  "other_tracks": {
+    "nm_03543": "waivers ECFs 16-19; last ~Nov 22; answer window open",
+    "08047": "PHV granted Nov 23; last updated Nov 25",
+    "2d_cir_26-2945": "opened Oct 16; no further public activity"
+  },
+  "gaps_priority": [
+    "post-deadline claimant count / ratchet",
+    "28th accounting",
+    "uncharged SDNY inquiry scope",
+    "Hofbaver appeal status",
+    "NM answers",
+    "08047 residual"
+  ],
+  "new_entities": [],
+  "next": "C1474 later 28 Nov ET or post-2 Dec",
+  "drive_folder_id": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation"
+}
