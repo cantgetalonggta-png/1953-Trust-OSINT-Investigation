@@ -1,0 +1,42 @@
+{
+  "cycle": 1472,
+  "date": "2026-11-28",
+  "timestamp_et": "~19:23",
+  "timestamp_mst": "~17:23",
+  "status": "post-deadline negative-control",
+  "primary_dockets": {
+    "ward_indyke_01204": {
+      "cl_last_updated": "2026-11-23 10:24 a.m.",
+      "last_known_filing": "ECF 449 (2026-10-15, Hofbaver interlocutory appeal from ECF 445; 2d Cir. 26-2945)",
+      "hearing": "2026-12-02 14:00 ET Courtroom 15A"
+    },
+    "settlement_site": {
+      "last_updated": "2026-10-05",
+      "nov_23_deadlines": "passed",
+      "hearing": "2026-12-02 14:00 ET"
+    },
+    "nm_03543": {
+      "docket_last_updated": "~2026-11-27",
+      "waivers": "ECFs 16-19 (Nov 19-20, 2026) for Indyke, Kahn, Estate, 1953 Trust"
+    },
+    "08047": {
+      "phv": "Jean Sutton Martin granted ~Nov 23 (prior cycle)"
+    }
+  },
+  "adjacent_media": [
+    "Guardian 28 Nov 2026 Bekiempis: Freeman CSAM/estate-release concerns; Ruzumna class clarification (CSAM-only outside class)",
+    "Newsmax 28 Nov 2026: $35M deal final hearing Dec 2; restates ratchet and Marsh objections"
+  ],
+  "gaps_priority": [
+    "post-Nov 23 eligible claimant count / $25M-$35M ratchet",
+    "28th USVI interim accounting",
+    "uncharged SDNY inquiry scope",
+    "Hofbaver appeal status",
+    "NM 03543 answer window",
+    "08047 residual"
+  ],
+  "new_entities": [],
+  "next": "C1473 later 28 Nov ET or post-2 Dec 2026",
+  "memo_path": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1472-2026-11-28.pdf",
+  "breadcrumb_path": "artifacts/strand-swarm-v3/out/C1472_BREADCRUMB.json"
+}
