@@ -1,0 +1,29 @@
+{
+  "cycle": "C1498",
+  "date": "2026-11-29",
+  "utc": "2026-11-30T00:24:00Z",
+  "et": "~19:24",
+  "type": "post-deadline negative-control",
+  "status": "process-only",
+  "cl_01204": {
+    "last_updated": "2026-11-23 10:24 a.m.",
+    "last_known_filing": "ECF 449 (2026-10-15) Hofbaver interlocutory appeal / 2d Cir 26-2945",
+    "hearing": "2026-12-02 14:00 ET"
+  },
+  "settlement_site": "Oct 5 stamp; Nov 23 close confirmed; Dec 2 2pm EST hearing",
+  "nm_03543": "waivers ECFs 16-19 Nov 19-20; last updated ~Nov 27; no answers",
+  "08047": "PHV granted Nov 23",
+  "new_entities": [],
+  "gaps": [
+    "claimant count / ratchet",
+    "28th accounting",
+    "uncharged SDNY inquiry",
+    "Hofbaver appeal status",
+    "NM answers",
+    "08047 residual"
+  ],
+  "adjacent": "Guardian/Newsmax/Capital Covered 28 Nov Freeman CSAM scope + Ruzumna clarification; Money Times 29 Nov prior accounting restatement",
+  "drive_folder": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
+  "next": "C1499 later 29/30 Nov ET or post-2 Dec"
+}
