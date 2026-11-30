@@ -1,0 +1,14 @@
+{
+  "cycle": 1516,
+  "date": "2026-11-30",
+  "timestamp_et": "14:22",
+  "timestamp_utc": "19:22",
+  "type": "post-deadline negative-control",
+  "process_status": "CL 01204 last updated Nov 23 10:24 a.m.; last known filing ECF 449 Hofbaver appeal / 2d Cir 26-2945; settlement site Oct 5 stamp / Nov 23 close / Dec 2 14:00 ET hearing; NM waivers prior; 08047 PHV granted Nov 23",
+  "new_entities": [],
+  "gaps_priority": ["claimant count/ratchet", "28th accounting", "uncharged SDNY inquiry", "Hofbaver appeal", "NM answers", "08047 residual"],
+  "hearing": "2 Dec 2026 14:00 ET Courtroom 15A",
+  "memo": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1516-2026-11-30.md",
+  "adjacent": "28-30 Nov Guardian/Newsmax/Capital Covered/yournews/Wisevoter cluster restating Freeman CSAM/estate-release + Ruzumna class clarification; no new primary filings",
+  "next": "C1517 later 30 Nov ET or post-2 Dec"
+}
