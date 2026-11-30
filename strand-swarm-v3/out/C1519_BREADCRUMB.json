@@ -1,0 +1,16 @@
+{
+  "cycle": 1519,
+  "date": "2026-11-30",
+  "time_et": "~17:24",
+  "type": "process-only-negative-control",
+  "status": "completed",
+  "memo_md": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1519-2026-11-30.md",
+  "memo_pdf": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1519-2026-11-30.pdf",
+  "hearing": "2026-12-02 14:00 ET",
+  "last_known_ecf": "449",
+  "gaps": ["claimant_count_ratchet", "28th_accounting", "uncharged_sdny", "hofbaver_appeal", "nm_answers", "08047_residual"],
+  "new_entities": [],
+  "drive_folder": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
+  "next": "C1520 post-2Dec or sooner"
+}
