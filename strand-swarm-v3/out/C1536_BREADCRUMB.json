@@ -1,0 +1,40 @@
+{
+  "cycle": 1536,
+  "date": "2026-12-01",
+  "timestamp_et": "~14:30",
+  "timestamp_mst": "~12:30",
+  "type": "post-deadline negative-control pre-hearing",
+  "memo_pdf": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1536-2026-12-01.pdf",
+  "primary_docket": {
+    "case": "1:24-cv-01204-AS (Ward/Doe 3 v. Indyke)",
+    "last_updated_courtlistener": "2026-11-30 21:10 ET",
+    "last_known_filing": "2026-11-30 Letter",
+    "prior_last_filing": "ECF 449 2026-10-15 Hofbaver interlocutory appeal",
+    "hearing": "2026-12-02 14:00 ET Courtroom 15A"
+  },
+  "settlement_site": {
+    "url": "https://www.sdnysettlementfund2026.com/",
+    "last_updated": "2026-10-05",
+    "claim_deadline_passed": "2026-11-23",
+    "hearing": "2026-12-02 14:00 EST"
+  },
+  "adjacent": {
+    "nm_1_26_cv_03543": "last known filing 2026-11-20 waivers; last updated ~2026-11-22",
+    "sdny_1_26_cv_08047": "PHV granted 2026-11-23; answers due 2026-12-16",
+    "hofbaver_2d_cir_26_2945": "opened 2026-10-16; no further public activity"
+  },
+  "gaps": [
+    "post-deadline eligible claimant count / $25M-$35M ratchet",
+    "28th accounting",
+    "uncharged SDNY inquiry scope",
+    "Hofbaver appeal status",
+    "NM answer window",
+    "08047 residual",
+    "1953 Trust residual corpus"
+  ],
+  "new_entities": [],
+  "assessment": "Process-only. New 30 Nov Letter is sole docket movement; content not public. Hearing tomorrow. All other surfaces static.",
+  "drive_folder_id": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
+  "next_cycle": "C1537 later 1 Dec ET or post-2 Dec hearing"
+}
