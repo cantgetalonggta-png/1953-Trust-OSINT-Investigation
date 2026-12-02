@@ -1,0 +1,15 @@
+{
+  "cycle": 1565,
+  "timestamp_utc": "2026-12-02T20:25:00Z",
+  "timestamp_et": "2026-12-02 15:25",
+  "window": "immediate post-hearing negative-control",
+  "status": "process-only; no final approval order visible",
+  "last_known_filing": "ECF 450 (30 Nov 2026 joint status report)",
+  "hearing": "2 Dec 2026 14:00 ET held; outcome pending docket",
+  "supplemental_claims": 25,
+  "new_entities": [],
+  "gaps": ["claimant_count_ratchet", "28th_accounting", "uncharged_sdny_inquiry", "hofbaver_appeal", "nm_answers", "08047_residual"],
+  "drive_folder": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
+  "next": "C1566"
+}
