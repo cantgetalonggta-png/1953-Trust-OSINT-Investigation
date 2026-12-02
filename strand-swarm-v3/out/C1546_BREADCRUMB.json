@@ -1,0 +1,16 @@
+{
+  "cycle": 1546,
+  "date": "2026-12-01",
+  "timestamp_utc": "2026-12-02T00:28:00Z",
+  "target": "THE 1953 TRUST",
+  "status": "process-only negative-control post-deadline",
+  "new_nodes": ["ECF 450 Letter in 1:24-cv-01204-AS (filed 2026-11-30 19:46 EST)"],
+  "key_events": [
+    "Final hearing scheduled 2026-12-02 14:00 ET Judge Subramanian",
+    "Claim/opt-out window closed 2026-11-23",
+    "Settlement site last stamp 2026-10-05"
+  ],
+  "gaps": ["claimant count/ratchet", "28th accounting", "uncharged SDNY inquiry", "Hofbaver appeal status", "NM answers", "ECF 450 content"],
+  "drive_folder": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "next": "C1547 post-2 Dec hearing"
+}
