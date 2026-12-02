@@ -1,0 +1,26 @@
+{
+  "cycle": "C1566",
+  "date": "2026-12-02",
+  "time_et": "~16:30",
+  "status": "Final approval granted by Judge Subramanian (Ward v. Indyke / Doe 3 v. Indyke 1:24-cv-01204-AS)",
+  "key_facts": [
+    "Final approval of $25M/$35M class settlement entered 2 Dec 2026 hearing",
+    "ECF 450: +25 additional Questionnaires from supplemental notice; no new opt-outs/objections",
+    "Prior >80 submissions / ~64 eligible; ratchet expected to hit $35M",
+    "No admission of wrongdoing by Indyke or Kahn",
+    "Hofbaver interlocutory appeal (2d Cir 26-2945) still pending; parties call it defective"
+  ],
+  "gaps": [
+    "Exact eligible count / formal ratchet",
+    "Final Approval Order text on public docket",
+    "28th accounting",
+    "Uncharged SDNY inquiry status",
+    "Hofbaver appeal resolution",
+    "NM case residual",
+    "Actual 1953 Trust distributions"
+  ],
+  "nodes": ["1953 Trust", "Karyna Shuliak", "Darren K. Indyke", "Richard D. Kahn", "Jennifer Freeman", "Kamila Krachova Hofbaver", "NM AG Torrez"],
+  "drive_folder": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
+  "next": "C1567 post-order or material new activity"
+}
