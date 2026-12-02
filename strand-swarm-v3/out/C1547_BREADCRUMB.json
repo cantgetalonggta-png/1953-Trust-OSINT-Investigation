@@ -1,0 +1,38 @@
+{
+  "cycle": "C1547",
+  "date": "2026-12-01",
+  "timestamp_et": "~19:20 ET",
+  "timestamp_mst": "~18:20 MST",
+  "type": "pre-hearing negative-control process-only",
+  "memo": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1547-2026-12-01.md",
+  "status": {
+    "ward_indyke": "1:24-cv-01204-AS last known ECF 449 (15 Oct 2026 Hofbaver appeal); header dwell Nov 23 10:24 a.m.; hearing 2 Dec 2026 14:00 ET",
+    "settlement_site": "sdnysettlementfund2026.com last updated 5 Oct 2026; claim/opt-out closed 23 Nov; hearing 2 Dec 2pm EST",
+    "nm_03543": "waivers ECFs 16-19 ~19-20 Nov for Trust/Estate/Indyke/Kahn",
+    "08047": "PHV Jean Sutton Martin granted 23 Nov",
+    "accounting": "no 28th accounting",
+    "inquiry": "SDNY uncharged",
+    "distributions": "none confirmed from 1953 Trust"
+  },
+  "new_entities": [],
+  "nodes_expanded": [
+    "Karyna Shuliak ($50M + $50M annuity + properties)",
+    "Lawrence Paul Visoski Jr. ($10M pilot)",
+    "Ghislaine Maxwell ($10M added final trust)",
+    "Mark Epstein ($10M children trust)",
+    "Martin Nowak ($5M Harvard)",
+    "Simone K. Lelchuk (settlement administrator)",
+    "HBRK Associates (Kahn firm)"
+  ],
+  "gaps_priority": [
+    "claimant count / ratchet",
+    "28th accounting",
+    "uncharged SDNY inquiry",
+    "Hofbaver appeal status",
+    "NM answers",
+    "08047 residual"
+  ],
+  "drive_folder": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
+  "next": "C1548 post-hearing 2 Dec 2026 or sooner"
+}
