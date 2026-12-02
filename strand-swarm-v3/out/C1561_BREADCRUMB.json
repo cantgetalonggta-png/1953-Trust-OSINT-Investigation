@@ -1,0 +1,30 @@
+{
+  "cycle": 1561,
+  "timestamp_utc": "2026-12-02T17:31:26Z",
+  "timestamp_et": "2026-12-02T12:31:00-05:00",
+  "status": "pre-hearing negative-control process-only",
+  "hearing": {
+    "case": "1:24-cv-01204-AS Ward/Doe 3 v. Indyke",
+    "judge": "Arun Subramanian",
+    "datetime_et": "2026-12-02T14:00:00-05:00",
+    "status": "scheduled / not yet reported"
+  },
+  "last_known_filings": {
+    "CL01204": "ECF 450 Letter 30 Nov 2026 (content unavailable); prior ECF 449 15 Oct 2026 Hofbaver appeal",
+    "settlement_site": "last updated 5 Oct 2026; hearing 2 Dec 14:00 ET confirmed",
+    "NM03543": "waivers ECFs 16-19 ~19-20 Nov",
+    "08047": "activity through 1 Dec 2026 (sealed/replies)"
+  },
+  "new_entities": [],
+  "gaps_priority": [
+    "claimant count / $25M-$35M ratchet",
+    "28th accounting",
+    "uncharged SDNY inquiry",
+    "Hofbaver appeal 26-2945",
+    "NM answers",
+    "08047 residual"
+  ],
+  "drive_folder_id": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
+  "next_cycle": "C1562 post-hearing or later 2/3 Dec ET"
+}
