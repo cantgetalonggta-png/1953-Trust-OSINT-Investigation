@@ -1,0 +1,22 @@
+{
+  "cycle": "C1549",
+  "date": "2026-12-01",
+  "timestamp_utc": "2026-12-02T02:30:00Z",
+  "timestamp_et": "2026-12-01T21:30:00-05:00",
+  "timestamp_mst": "2026-12-01T19:30:00-07:00",
+  "mission": "THE 1953 TRUST",
+  "type": "pre-hearing negative-control process-only",
+  "status": "completed",
+  "memo_pdf": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1549-2026-12-01.pdf",
+  "key_findings": [
+    "No material change to residual corpus",
+    "No 28th accounting",
+    "No criminal charges against Indyke/Kahn",
+    "Hearing still 2 Dec 2026 14:00 ET",
+    "Claim window closed 23 Nov",
+    "Settlement site last stamp 5 Oct 2026"
+  ],
+  "gaps": ["G-priority-1 claimant count/ratchet", "G-priority-2 28th accounting", "G-priority-3 uncharged SDNY inquiry", "G-priority-4 Hofbaver appeal", "G-priority-5 NM answers", "G-priority-6 08047 residual", "G-priority-7 post-hearing outcome"],
+  "new_entities": [],
+  "next": "C1550 later 1/2 Dec ET or post-2 Dec hearing"
+}
