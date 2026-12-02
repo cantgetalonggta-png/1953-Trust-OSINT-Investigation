@@ -1,0 +1,20 @@
+{
+  "cycle": 1570,
+  "date": "2026-12-02",
+  "utc": "2026-12-02T23:26:07Z",
+  "et_approx": "18:26",
+  "mst_approx": "16:26",
+  "type": "post_hearing_final_approval",
+  "case": "1:24-cv-01204-AS (S.D.N.Y.) Ward / Doe 3 v. Indyke",
+  "key_event": "Judge Arun Subramanian granted final approval of up to $35M ($25M ratchet) class settlement funded by Estate / 1953 Trust",
+  "last_known_ecf": 450,
+  "ecf_450": "30 Nov 2026 joint status report; +25 potential Class Members from supplemental notice; no additional opt-outs/objections",
+  "settlement_site": "sdnysettlementfund2026.com (hearing held; deadlines closed 23 Nov)",
+  "no_new_entities": true,
+  "nodes": ["1953 Trust", "Darren K. Indyke", "Richard D. Kahn", "Estate of Jeffrey E. Epstein", "Karyna Shuliak", "Allyson Ward", "Sigrid McCawley", "Simone K. Lelchuk / JND", "Daniel Weiner"],
+  "gaps": ["final order ECF", "claimant count/ratchet", "28th accounting", "uncharged SDNY inquiry", "NM answers", "Hofbaver appeal", "08047 residual"],
+  "ward_hearing": "held 2 Dec 2026 14:00 ET; final approval granted",
+  "drive_folder": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
+  "next": "C1571 later 2/3 Dec ET"
+}
