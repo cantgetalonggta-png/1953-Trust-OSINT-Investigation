@@ -1,0 +1,29 @@
+{
+  "cycle": 1590,
+  "date": "2026-12-03",
+  "timestamp_utc": "2026-12-03T20:25:51Z",
+  "timestamp_et": "~15:25",
+  "status": "completed",
+  "type": "post-final-approval negative-control",
+  "key_event": "Judge Arun Subramanian granted final approval 2 Dec 2026 to Ward v. Indyke settlement (up to $35M / $25M ratchet)",
+  "docket": {
+    "case": "1:24-cv-01204-AS",
+    "last_known_ecf": "450 (30 Nov 2026 joint status)",
+    "hearing": "2 Dec 2026 14:00 ET – approved",
+    "hofbaver_appeal": "ECF 449 / 2d Cir 26-2945 pending"
+  },
+  "settlement_site": "last updated 5 Oct 2026; claims closed 23 Nov",
+  "gaps": [
+    "exact eligible claimant count / ratchet",
+    "final order text",
+    "28th accounting / residual corpus",
+    "uncharged SDNY inquiry",
+    "Hofbaver appeal",
+    "NM answers",
+    "08047 residual"
+  ],
+  "new_entities": [],
+  "drive_folder": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
+  "next": "C1591 later 3 Dec ET or 4 Dec"
+}
