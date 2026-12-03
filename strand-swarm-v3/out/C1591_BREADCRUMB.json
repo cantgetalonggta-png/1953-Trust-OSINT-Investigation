@@ -1,0 +1,16 @@
+{
+  "cycle": "C1591",
+  "date": "2026-12-03",
+  "timestamp_utc": "2026-12-03T21:25:00Z",
+  "mission": "THE 1953 TRUST",
+  "status": "process-only post-final-approval",
+  "key_event": "Judge Subramanian granted final approval to $35M Ward v. Indyke settlement on 2 Dec 2026",
+  "last_known_ecf_ward": "ECF 450 (30 Nov 2026 joint status); approval at 2 Dec hearing",
+  "nm_case": "1:26-cv-03543 waivers ECFs 16-19; 1953 Trust named",
+  "new_entities": [],
+  "gaps_priority": ["claimant count/ratchet", "28th accounting", "uncharged SDNY inquiry", "Hofbaver appeal", "NM answers"],
+  "drive_folder_id": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
+  "memo_path": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1591-2026-12-03.md",
+  "next": "C1592 later 3/4 Dec ET or post-order"
+}
