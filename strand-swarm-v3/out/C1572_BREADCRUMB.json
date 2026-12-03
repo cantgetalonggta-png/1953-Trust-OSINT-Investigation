@@ -1,0 +1,13 @@
+{
+  "cycle": "C1572",
+  "date": "2026-12-02",
+  "timestamp_utc": "2026-12-03T00:25:39Z",
+  "event": "Final approval granted in Ward v. Indyke 1:24-cv-01204-AS",
+  "settlement": "$35M if >=40 eligible; $25M if fewer; 30% fees approved",
+  "docket_note": "Written order not yet on RECAP as of last refresh; news confirmation of oral grant at 14:00 ET hearing",
+  "prior_ecf": "450 joint status 30 Nov ( +25 questionnaires, no new opt-outs/objections)",
+  "gaps": ["claimant count/ratchet", "written final order", "28th accounting", "Hofbaver appeal", "NM answers", "uncharged inquiry"],
+  "drive_folder": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
+  "next": "C1573 post-order or continued monitoring"
+}
