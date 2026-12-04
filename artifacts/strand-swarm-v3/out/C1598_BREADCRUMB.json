@@ -1,0 +1,25 @@
+{
+  "cycle": 1598,
+  "timestamp_utc": "2026-12-04T02:14:00Z",
+  "timestamp_et": "2026-12-03T21:14:00-05:00",
+  "type": "post_final_approval_negative_control",
+  "target": "THE 1953 TRUST",
+  "key_event": "Final approval of up to $35M Ward/Indyke settlement granted 2 Dec 2026 by Judge Subramanian (1:24-cv-01204-AS). 30% fees approved. Claim window closed 23 Nov; +25 questionnaires from supplemental notice.",
+  "docket_status": {
+    "case": "1:24-cv-01204-AS (Doe 3 / Ward v. Indyke)",
+    "courtlistener_last_updated": "2026-12-02 15:28",
+    "last_known_filing": "2026-11-30 ECF 450 (joint status letter)",
+    "hearing": "2 Dec 2026 14:00 ET completed with final approval"
+  },
+  "gaps_priority": [
+    "eligible claimant count / $25M-$35M ratchet",
+    "28th accounting / residual corpus",
+    "uncharged SDNY inquiry scope",
+    "Hofbaver interlocutory appeal (2d Cir 26-2945)",
+    "NM 1:26-cv-03543 answers",
+    "08047 residual"
+  ],
+  "new_entities": [],
+  "memo_path": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1598-2026-12-03.pdf",
+  "notes": "Process-only educational intel. No new nodes. Residual pool reduced by approved settlement. Backup to Drive + GitHub following."
+}
