@@ -1,0 +1,27 @@
+{
+  "cycle": 1596,
+  "timestamp_utc": "2026-12-04T01:18:00Z",
+  "timestamp_mst": "2026-12-03T18:18:00-07:00",
+  "type": "post-final-approval negative-control / process update",
+  "key_event": "Judge Subramanian final approval of Ward v. Indyke settlement (up to $35M) on 2 Dec 2026 confirmed via multiple news sources; ECF order not yet on RECAP.",
+  "docket_status": {
+    "case": "1:24-cv-01204-AS",
+    "last_known_filing": "ECF 450 (30 Nov 2026 joint status)",
+    "courtlistener_last_updated": "2026-12-02 15:28",
+    "hearing": "2 Dec 2026 14:00 ET — held and approved per reports"
+  },
+  "gaps": [
+    "eligible claimant count / ratchet",
+    "final approval order ECF",
+    "28th accounting",
+    "uncharged SDNY inquiry",
+    "Hofbaver appeal",
+    "NM answers / injunction",
+    "08047 residual"
+  ],
+  "files": {
+    "pdf": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1596-2026-12-03.pdf",
+    "md": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1596-2026-12-03.md"
+  },
+  "next": "C1597 later 3/4 Dec ET or upon ECF appearance"
+}
