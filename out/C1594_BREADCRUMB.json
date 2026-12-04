@@ -1,0 +1,11 @@
+{
+  "cycle": 1594,
+  "timestamp_utc": "2026-12-04T00:20:49Z",
+  "timestamp_et": "2026-12-03T19:20 ET",
+  "status": "MAJOR UPDATE - FINAL APPROVAL GRANTED",
+  "summary": "Judge Arun Subramanian granted final approval on Dec 2, 2026 to the $35 million class settlement in Ward v. Indyke (1:24-cv-01204-AS). Multiple outlets (Reuters, Guardian, Al Jazeera, Straits Times, NewsNation) confirm. Supplemental notice added 25 questionnaires (ECF 450 Nov 30); prior claims >80 with ~64 eligible. Ratchet likely triggered $35M. Attorneys' fees 30%. No new entities. Gaps: exact eligible count, formal order docketing (CourtListener last filing still Nov 30), 28th accounting, uncharged SDNY inquiry, Hofbaver appeal status, NM answers, 08047 residual.",
+  "nodes": ["Darren Indyke", "Richard Kahn", "1953 Trust", "Estate of Jeffrey E. Epstein", "Allyson Ward", "Sigrid McCawley", "Boies Schiller Flexner", "Daniel Ruzumna", "Jennifer Freeman", "Simone Lelchuk", "JND Legal Administration", "Kamila Krachova Hofbaver", "Raúl Torrez", "New Mexico case 1:26-cv-03543"],
+  "gaps": ["G-claim-count-exact", "G-28th-accounting", "G-uncharged-SDNY", "G-Hofbaver-appeal", "G-NM-answers", "G-08047-residual", "G-formal-order-docket"],
+  "sources": ["Reuters 2026-12-02", "Guardian 2026-12-02", "Al Jazeera 2026-12-02", "CourtListener ECF 450", "NewsNation 2026-12-02"],
+  "next": "C1595 post-order docketing or NM/accounting updates"
+}
