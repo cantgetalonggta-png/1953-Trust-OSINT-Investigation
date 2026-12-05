@@ -1,0 +1,24 @@
+{
+  "cycle": 1621,
+  "timestamp_utc": "2026-12-05T00:21:06Z",
+  "timestamp_et": "2026-12-04 ~19:21",
+  "timestamp_mst": "2026-12-04 ~17:21",
+  "type": "post_final_approval_status",
+  "primary_node": "Ward v. Indyke 1:24-cv-01204-AS",
+  "key_event": "Final approval granted 2 Dec 2026 by Judge Arun Subramanian for settlement up to $35M (30% fees approved)",
+  "ratchet_status": "Reporting treats as $35M; prior claim volume +25 supplemental supports 40+ threshold",
+  "estate_context": "Prior restitution ~$121M; other settlements ~$49M; remaining resources more limited",
+  "objections_appeals": "Freeman CSAM concerns; Hofbaver 2d Cir 26-2945 characterized as frivolous/defective by parties (ECF 450)",
+  "ancillary": {
+    "nm_1_26_cv_03543": "waivers executed Nov 19-20; answer window open",
+    "08047": "PHV granted Nov 23; residual unconfirmed",
+    "28th_accounting": "none observed",
+    "sdny_inquiry": "uncharged"
+  },
+  "gaps": "G-01 to G-28 open; priority: exact claimant count/ratchet confirmation, 28th accounting, uncharged inquiry, Hofbaver appeal, NM answers, 08047 residual",
+  "new_entities": [],
+  "memo_path": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1621-2026-12-04.pdf",
+  "drive_folder_id": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
+  "next_cycle": "C1622 later 4/5 Dec 2026 ET or post-final-judgment entry"
+}
