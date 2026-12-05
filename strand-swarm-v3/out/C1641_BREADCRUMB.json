@@ -1,0 +1,28 @@
+{
+  "cycle": 1641,
+  "date": "2026-12-05",
+  "timestamp_utc": "2026-12-05T22:15:00Z",
+  "timestamp_mst": "2026-12-05T15:15:00-07:00",
+  "type": "post-final-approval process update",
+  "case": "Ward v. Indyke 1:24-cv-01204-AS",
+  "key_events": [
+    "Dec 2 2026 final approval hearing held; settlement approved",
+    "ECF 452 [Proposed] Order and Final Judgment filed Dec 4 2026 (dated Dec 2)",
+    "Estate directed to pay $35,000,000",
+    "Objections overruled; class certified for settlement",
+    "ECF 450 Nov 30 joint status: +25 potential claimants from supplemental notice; no new opt-outs/objections"
+  ],
+  "settlement_site_status": "last updated Oct 5 2026; no post-approval update",
+  "nm_case": "1:26-cv-03543 routine docket activity Dec 2",
+  "new_entities": [],
+  "gaps": [
+    "eligible claimant count confirmation",
+    "next estate/1953 Trust accounting",
+    "Hofbaver appeal status",
+    "NM responsive pleadings",
+    "uncharged inquiry status"
+  ],
+  "drive_folder_id": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
+  "next_cycle": "C1642 later 2026-12-05 or 2026-12-06"
+}
