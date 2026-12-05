@@ -1,28 +1,26 @@
 {
   "cycle": 1641,
-  "date": "2026-12-05",
-  "timestamp_utc": "2026-12-05T22:15:00Z",
-  "timestamp_mst": "2026-12-05T15:15:00-07:00",
-  "type": "post-final-approval process update",
-  "case": "Ward v. Indyke 1:24-cv-01204-AS",
-  "key_events": [
-    "Dec 2 2026 final approval hearing held; settlement approved",
-    "ECF 452 [Proposed] Order and Final Judgment filed Dec 4 2026 (dated Dec 2)",
-    "Estate directed to pay $35,000,000",
-    "Objections overruled; class certified for settlement",
-    "ECF 450 Nov 30 joint status: +25 potential claimants from supplemental notice; no new opt-outs/objections"
-  ],
-  "settlement_site_status": "last updated Oct 5 2026; no post-approval update",
-  "nm_case": "1:26-cv-03543 routine docket activity Dec 2",
-  "new_entities": [],
+  "timestamp_utc": "2026-12-05T23:15:00Z",
+  "timestamp_et": "2026-12-05T18:15:00-05:00",
+  "timestamp_mst": "2026-12-05T16:15:00-07:00",
+  "mission": "STRAND permanent mission target: THE 1953 TRUST (Epstein pour-over USVI trust, 8 Aug 2019)",
+  "status": "process-only post-final-approval confirmation",
+  "key_event": "Judge Arun Subramanian granted final approval 2 Dec 2026 in Ward v. Indyke 1:24-cv-01204-AS; ECF 452 (filed 4 Dec) orders Estate payment of $35,000,000 (40+ Eligible Class Member ratchet met). Objections overruled. Litigation dismissed with prejudice.",
+  "last_known_filings": {
+    "CL_01204": "ECF 452 Order and Final Judgment (4 Dec 2026); prior ECF 450 joint status (30 Nov)",
+    "NM_03543": "waivers ECFs 16-19 (19-20 Nov); last public activity mid-late Nov",
+    "08047": "activity through ~1-2 Dec; PHV granted Nov 23"
+  },
   "gaps": [
-    "eligible claimant count confirmation",
-    "next estate/1953 Trust accounting",
-    "Hofbaver appeal status",
-    "NM responsive pleadings",
-    "uncharged inquiry status"
+    "exact eligible claimant count / allocation",
+    "28th accounting",
+    "uncharged SDNY inquiry scope",
+    "Hofbaver appeal 2d Cir 26-2945 status",
+    "NM answer window / bequest injunction",
+    "08047 residual"
   ],
+  "new_entities": [],
+  "next": "C1642 later 5 Dec or 6 Dec ET",
   "drive_folder_id": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
-  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
-  "next_cycle": "C1642 later 2026-12-05 or 2026-12-06"
+  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation"
 }
