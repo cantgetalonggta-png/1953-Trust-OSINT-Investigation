@@ -1,0 +1,16 @@
+{
+  "cycle": 1646,
+  "timestamp_utc": "2026-12-06T01:18:49Z",
+  "timestamp_et": "2026-12-05T20:18:00-05:00",
+  "status": "post-final-approval",
+  "key_event": "Judge Subramanian final approval of $35M settlement Ward v. Indyke 1:24-cv-01204-AS on 2026-12-02; ECF 452 Order and Final Judgment filed 2026-12-04",
+  "settlement_amount": 35000000,
+  "ratchet_triggered": true,
+  "fees_percent": 30,
+  "fees_amount": 10500000,
+  "expenses": 841894.60,
+  "last_known_ecf": 452,
+  "gaps": ["exact_eligible_count", "distribution_timeline", "28th_accounting", "sdny_inquiry", "hofbaver_appeal", "nm_case", "08047_residual"],
+  "drive_folder": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation"
+}
