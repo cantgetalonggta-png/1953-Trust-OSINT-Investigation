@@ -1,0 +1,24 @@
+{
+  "cycle": 1648,
+  "timestamp_utc": "2026-12-06T02:13:00Z",
+  "local_mst": "2026-12-05 ~19:13",
+  "memo_path": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1648-2026-12-05.pdf",
+  "status": "process-only post-final-approval negative-control",
+  "key_facts": {
+    "ward_v_indyke": "1:24-cv-01204-AS final approval 2 Dec 2026; ECF 452 Order and Final Judgment 4 Dec 2026; $35M Global Settlement Amount; 30% fees + $841,894.60 expenses approved",
+    "supplemental_notice": "additional 25 potential Class Members; no new opt-outs/objections (ECF 450)",
+    "hofbaver_appeal": "ECF 449 pro se; 2d Cir 26-2945 status pending",
+    "nm_case": "1:26-cv-03543 Torrez v. Indyke et al.; waivers of service executed",
+    "new_entities": "none"
+  },
+  "gaps_priority": [
+    "exact eligible claimant count / ratchet confirmation details",
+    "distribution timeline from Qualified Settlement Account",
+    "28th accounting of Estate / 1953 Trust",
+    "uncharged SDNY inquiry scope",
+    "Hofbaver appeal status",
+    "NM answer window / subsequent proceedings",
+    "08047 residual"
+  ],
+  "next_cycle": "C1649 later 5/6 Dec ET or post-distribution"
+}
