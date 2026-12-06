@@ -1,0 +1,19 @@
+{
+  "cycle": 1664,
+  "timestamp_utc": "2026-12-06T19:20:00Z",
+  "timestamp_et": "2026-12-06T14:20:00-05:00",
+  "type": "post_final_approval_negative_control",
+  "status": "process_only",
+  "key_event": "Judge Subramanian final approval of Ward v. Indyke $35M settlement on 2026-12-02 (order entered ~2026-12-04)",
+  "docket_updates": {
+    "ward_indyke_01204": "last_known ~Dec 4 2026; settlement + fees order granted; +25 claims from supplemental notice; Hofbaver ECF 449 appeal pending",
+    "nm_03543": "waivers previously executed; answers window open",
+    "08047": "PHV granted Nov 23; residual activity"
+  },
+  "new_nodes": [],
+  "gaps": ["claimant_count_ratchet", "28th_accounting", "uncharged_sdny_inquiry", "hofbaver_appeal", "nm_answers", "08047_residual"],
+  "hearing": "completed 2026-12-02 14:00 ET",
+  "drive_folder": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
+  "next": "C1665 later 6 Dec ET"
+}
