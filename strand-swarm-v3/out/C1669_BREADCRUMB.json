@@ -1,29 +1,22 @@
 {
-  "cycle": 1669,
+  "cycle": "C1669",
   "date": "2026-12-06",
-  "timestamp_et": "~18:15",
-  "type": "post-hearing confirmation + negative-control",
-  "status": "process-only (final approval granted 2 Dec 2026)",
-  "key_events": [
-    "Final approval of up to $35M settlement granted by Subramanian at 2 Dec 2026 14:00 ET hearing",
-    "ECF 451: proposed order awarding 30% fees + $841,894.60 expenses (dated/filed 2 Dec)",
-    "ECF 450: joint letter 30 Nov reporting +25 additional Questionnaires/Releases from supplemental notice; no new opt-outs/objections",
-    "Settlement site still Oct 5 stamp / notes Dec 2 hearing",
-    "Hofbaver ECF 449 appeal characterized by parties as defective/frivolous"
-  ],
+  "timestamp_et": "~19:21",
+  "status": "post-final-approval negative-control",
+  "key_event": "Judge Subramanian granted final approval to $35M Ward v. Indyke settlement on 2 Dec 2026; fees order ECF 451",
+  "docket": {
+    "case": "1:24-cv-01204-AS",
+    "last_updated": "2026-12-06",
+    "last_filing": "2026-12-04",
+    "notable_ecfs": ["450 (30 Nov joint status +25 claims)", "451 (2 Dec fees order)"]
+  },
+  "settlement": {
+    "amount": "$35M (eligible >40)",
+    "fees": "30% + $841,894.60",
+    "approval_date": "2026-12-02"
+  },
+  "1953_trust": "still unfunded / never taken effect",
+  "gaps": ["precise claimant count", "current accounting", "Hofbaver appeal status", "NM AG progress", "residual inventory"],
   "new_entities": [],
-  "gaps_priority": [
-    "exact eligible claimant count / $35M ratchet confirmation",
-    "28th accounting",
-    "uncharged SDNY inquiry",
-    "Hofbaver 2d Cir 26-2945 status",
-    "NM 1:26-cv-03543 answers",
-    "08047 residual (answers due 16 Dec)"
-  ],
-  "ward_hearing": "completed 2 Dec 2026 14:00 ET; final approval granted",
-  "28th_accounting": "none observed",
-  "inquiry": "still uncharged",
-  "drive_folder_id": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
-  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
-  "next": "C1670 later 6 Dec ET or post-funding updates"
+  "next": "C1670"
 }
