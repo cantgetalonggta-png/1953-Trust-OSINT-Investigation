@@ -1,0 +1,15 @@
+{
+  "cycle": 1644,
+  "timestamp_utc": "2026-12-06T00:19:27Z",
+  "type": "post_final_approval_process_monitor",
+  "key_event": "Judge Subramanian granted final approval to Ward v. Indyke class settlement (up to $35M) on 2 Dec 2026; order entered 4 Dec 2026",
+  "docket_01204_last_known": "ECF ~451 (final approval order entered 4 Dec; signed 2 Dec)",
+  "settlement_site": "claim window closed 23 Nov 2026",
+  "nm_03543_status": "no new substantive filings located",
+  "hofbaver_appeal": "pending; parties characterize as frivolous/defective",
+  "new_entities": [],
+  "gaps_priority": ["claimant_count_ratchet", "28th_accounting", "uncharged_sdny_inquiry", "hofbaver_appeal", "nm_answers", "08047_residual"],
+  "drive_folder_id": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
+  "next_cycle": "C1645"
+}
