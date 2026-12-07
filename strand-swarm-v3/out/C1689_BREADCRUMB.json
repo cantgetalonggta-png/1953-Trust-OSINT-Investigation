@@ -1,15 +1,30 @@
 {
   "cycle": 1689,
-  "date": "2026-12-07",
-  "timestamp_utc": "2026-12-07T20:14:00Z",
-  "timestamp_mst": "2026-12-07T13:14:00-07:00",
-  "type": "post-final-approval negative-control",
-  "key_event": "ECF 452 Order and Final Judgment entered 4 Dec 2026 (signed 2 Dec); $35M Global Settlement Amount confirmed",
-  "memo_md": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1689-2026-12-07.md",
+  "timestamp_utc": "2026-12-07T22:17:13Z",
+  "timestamp_mst": "2026-12-07T15:17:13-07:00",
+  "type": "post-final-approval-negative-control",
+  "primary_docket": "Ward v. Indyke 1:24-cv-01204-AS",
+  "key_events": [
+    "ECF 450 joint status 30 Nov 2026: supplemental notice complete, +25 potential claimants",
+    "2 Dec 2026 final approval hearing and ORDER granting settlement + fees",
+    "Final Judgment entered ~4 Dec 2026",
+    "ECF 451 attorneys fees 30% + $841,894.60 expenses"
+  ],
+  "settlement": {
+    "structure": "$35M if >=40 eligible; $25M if <40",
+    "status": "finally approved",
+    "fees": "30% of Global Settlement Amount + $841894.60"
+  },
+  "gaps": [
+    "eligible claimant count / ratchet",
+    "28th accounting",
+    "uncharged SDNY inquiry",
+    "Hofbaver appeal 2d Cir 26-2945",
+    "NM Torrez 03543 response / blocking relief",
+    "08047 residual"
+  ],
   "drive_folder_id": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
   "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
-  "status": "completed",
-  "gaps_priority": ["exact_eligible_count", "28th_accounting", "uncharged_sdny_inquiry", "hofbaver_2dcir_26-2945", "nm_03543_answers", "08047_answers_due_16dec"],
-  "new_entities": [],
-  "next": "C1690"
+  "memo_path": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1689-2026-12-07.md",
+  "next_cycle": "C1690"
 }

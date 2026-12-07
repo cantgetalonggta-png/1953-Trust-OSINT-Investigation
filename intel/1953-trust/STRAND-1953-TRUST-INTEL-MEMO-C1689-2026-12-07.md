@@ -1,53 +1,59 @@
-# STRAND 1953 TRUST INTEL MEMO — Cycle 1689
-**Date:** 2026-12-07 (post-final-approval negative-control / status update)  
-**Timestamp UTC:** 2026-12-07T21:14Z  
-**Classification:** Educational OSINT / process-only synthesis  
-**Permanent Mission Target:** THE 1953 TRUST (Epstein pour-over USVI trust, 8 Aug 2019)
+# STRAND-1953-TRUST-INTEL-MEMO-C1689-2026-12-07
+
+**Cycle 1689** | Completed ~15:17 MST / 22:17 UTC, 7 December 2026  
+**Process-only negative-control post-final-approval**  
+**Ward v. Indyke 1:24-cv-01204-AS (SDNY)**  
+**Hearing held 2 Dec 2026 14:00 ET; Final Approval & Judgment entered**
 
 ## Executive Summary
-Final approval of the Ward v. Indyke class-action settlement (up to $35M / $25M ratchet) was granted by Judge Arun Subramanian on 2 December 2026. Final judgment entered ~4 December 2026. Supplemental notice produced +25 potential Class Member questionnaires; no new opt-outs or objections. 1953 Trust remains a non-effective pour-over vehicle. Estate assets continue to be constrained relative to ~$350M+ nominal bequests. No new criminal charges against Indyke or Kahn. Gaps G-priority list unchanged in substance.
+- Final approval of the class-action settlement (up to $35M / $25M ratchet) granted by Judge Arun Subramanian on 2 December 2026; Final Judgment entered ~4 December 2026.
+- Supplemental social-media notice (ECF 450 joint status 30 Nov 2026) yielded +25 additional potential Class Members’ Questionnaires/Releases; zero additional opt-outs or objections.
+- Attorneys’ fees: 30% of Global Settlement Amount + $841,894.60 expenses awarded to Boies Schiller Flexner LLP (ECF 451).
+- Pro se Notice of Interlocutory Appeal (ECF 449, Kamila Krachova Hofbaver) remains pending / characterized by parties as frivolous/defective; 2d Cir. 26-2945 status unchanged.
+- New Mexico action *Raul Torrez v. Indyke et al.* 1:26-cv-03543 (D.N.M.) continues; waivers of service previously executed; recent reassignment notice.
+- 1953 Trust remains pour-over vehicle that has never taken effect. Residual estate assets continue to be constrained by prior payouts (~$170M+ to victims), ongoing litigation, and administrative costs. Last public figures ~$107–127M.
+- No 28th accounting filed. SDNY inquiry remains uncharged. No new beneficiary distributions from the Trust.
 
-## Process Status (CL 01204 / Ward v. Indyke et al., 1:24-cv-01204-AS)
-- **Final approval hearing:** 2 Dec 2026, 14:00 ET, Courtroom 15A, SDNY.  
-- **Outcome:** Final approval granted. ORDER AND FINAL JUDGMENT signed 2 Dec 2026 / entered ~4 Dec 2026. Objections overruled. Class certified for settlement purposes.  
-- **Attorneys’ fees:** 30% of Global Settlement Amount + expenses $841,894.60 awarded to Boies Schiller Flexner LLP (ECF ~451).  
-- **Supplemental notice (ECF 450, 30 Nov 2026 joint status):** JND Legal Administration / Simone K. Lelchuk completed social-media notice. Additional 25 potential Class Members submitted Questionnaires and Releases. No additional opt-outs or objections.  
-- **Prior appeal:** Pro se ECF 449 (Hofbaver / Kamila Krachova Hofbaver) noted as potentially frivolous/defective; parties argued no final order existed at time of filing.  
-- **Settlement mechanics:** $35M if ≥40 eligible claimants; $25M if fewer. Claim window closed 23 Nov 2026. Fund Administrator: Simone K. Lelchuk / Resolution Services LLC.  
-- **Last known docket header:** Post-judgment termination of motions 422/424.
+## Key Docket Events (Ward)
+- 30 Nov 2026: ECF 450 Joint Status Report – supplemental notice complete; +25 claims; no new opt-outs/objections; parties ready for 2 Dec hearing; note on ECF 449 appeal.
+- 2 Dec 2026: Final Approval Hearing; ORDER granting Motion for Settlement and Attorneys’ Fees.
+- ~4 Dec 2026: Final Judgment entered; objections overruled; class certified for settlement purposes only.
+- Class definition: all females sexually assaulted/abused/trafficked by Epstein 1 Jan 1995 – 10 Aug 2019 who have not previously released the Estate.
+- Settlement structure: $35M if ≥40 eligible claimants; $25M if <40 (ratchet). Eligible claimant count post-supplemental notice still not publicly quantified beyond the +25.
 
-## 1953 Trust Ontology / Nodes
-- **Instrument:** The 1953 Trust (restatement of Jeffrey E. Epstein 2019 Trust), executed 8 Aug 2019 by Grantor Jeffrey E. Epstein; Trustees: Darren K. Indyke & Richard D. Kahn. Pour-over from Last Will. Has **never taken effect** as operating vehicle; assets remain in Estate pending probate/claims resolution (USVI).  
-- **Estate value (last public):** ~$107.6M–$127M range (Sept 2025 / mid-2026 accountings). Far below nominal bequest total >$350M.  
-- **Primary beneficiaries (visible):**  
-  - Karyna Shuliak: $50M + $50M lifetime annuity (+ properties/ring notes).  
-  - Darren K. Indyke: $50M (+ debt forgiveness, related entities).  
-  - Richard D. Kahn: $25M (+ debt forgiveness).  
-  - Ghislaine Maxwell: $10M.  
-  - Lawrence P. Visoski Jr.: $10M.  
-  - Mark Epstein (brother, for children): $10M.  
-  - Other staff/pilots/managers: $1M–$5M (e.g., Rogers, Klein, Fontanilla, Rodriguez, Contrin, de Jongh, Nowak, etc.).  
-- **Redacted:** ~14 female (or mostly female) beneficiaries totaling ~$73M+.  
-- **Control:** Indyke & Kahn remain co-executors, co-trustees, and largest non-Shuliak beneficiaries. No distributions from Trust reported.  
-- **Adjacent litigation:** New Mexico v. Indyke/Kahn (1:26-cv-03543) seeks to block payouts / recover. Other residual cases (08047, etc.) pending.  
+## Adjacent Matters
+- **NM Torrez 1:26-cv-03543**: Seeks to block distributions to Indyke ($50M bequest) and Kahn ($25M) from 1953 Trust / Estate; alleges facilitation/concealment of trafficking including at Zorro Ranch. Estate named; Trust named. Recent docket note on reassignment (2 Dec).
+- **Doe v. Indyke 1:26-cv-08047** (Woods III / Figueredo): PHV for Jean Sutton Martin previously granted; answer deadline extended to 16 Dec 2026.
+- Guardian / Newsmax / other restatements of CSAM/estate-release class-scope issues (Freeman/Marsh Law objections) remain noted but overruled for settlement approval.
+- Public beneficiary list (DOJ EFTA01266204 et al.): Karyna Shuliak (~$100M+ outright + annuity + properties), Indyke $50M, Kahn $25M, and ~40 other named individuals (Shuliak annuity + properties; Visoski; Nowak; various staff, associates). Listings are not findings of wrongdoing.
 
 ## Gaps (Priority Unchanged)
-- Eligible claimant count / $25M vs $35M ratchet resolution.  
-- 28th (or latest) Estate accounting / USVI probate status.  
-- Uncharged SDNY inquiry scope (if any).  
-- Residual PHV / other case intersections.  
-- Actual Trust funding / any distributions.  
-- Liquidation of residual investments (e.g., Valar Ventures).  
+- G-xx: Exact post-deadline / post-supplemental eligible claimant count and resulting ratchet ($25M vs $35M).
+- 28th accounting of Estate / Trust.
+- Scope and status of any uncharged SDNY inquiry involving Indyke/Kahn.
+- Status of Hofbaver appeal (2d Cir. 26-2945).
+- NM answer / response window and any interim relief on blocking Trust distributions.
+- Residual 08047 issues.
+- Whether any Trust corpus has ever been funded or remains purely pour-over.
 
-## Adjacent Notes
-- Public reporting (Guardian, Reuters, Al Jazeera, The Hill, etc.) confirms final approval 2 Dec 2026.  
-- No new entities or criminal developments identified in this cycle.  
+## Nodes / Entities (No New Primary Nodes This Cycle)
+- Darren K. Indyke (co-executor, co-trustee, $50M beneficiary)
+- Richard D. Kahn (co-executor, co-trustee, $25M beneficiary)
+- The 1953 Trust (pour-over, 8 Aug 2019 restatement; never effective)
+- Estate of Jeffrey E. Epstein
+- Karyna Shuliak (primary beneficiary)
+- JND Legal Administration / Simone K. Lelchuk (Fund Administrator)
+- Boies Schiller Flexner LLP (Class Counsel)
+- Jennifer Freeman / Marsh Law Firm (objectors)
+- Kamila Krachova Hofbaver (pro se appellant)
+- Raúl Torrez / State of New Mexico
 
-## Backup / Deployment
-- Local: artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1689-2026-12-07.md  
-- Drive folder: 1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer (upload pending)  
-- GitHub: cantgetalonggta-png/1953-Trust-OSINT-Investigation (push pending)  
+## Process Status
+Process-only cycle. Header dwell / last known major filing activity centered on 2–4 Dec 2026 final approval package. No new entities or novel factual developments beyond confirmation of final approval and judgment entry. Next monitoring window: post-judgment claim processing, NM responses, any accounting filing, appeal status.
 
-**Next:** C1690 post-judgment monitoring (claim resolution, accounting, NM case).  
+**Drive folder**: 1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer  
+**GitHub**: cantgetalonggta-png/1953-Trust-OSINT-Investigation  
+**Next cycle**: C1690 later 7 Dec 2026 or 8 Dec ET.
 
-*Educational synthesis only. Sources: CourtListener/Trellis/RECAP, contemporaneous news, prior STRAND cycles.*
+---
+*Educational / OSINT intelligence memorandum only. Not legal advice. All public-record derived.*
