@@ -1,0 +1,35 @@
+{
+  "cycle": 1688,
+  "timestamp_utc": "2026-12-07T17:21:10Z",
+  "timestamp_et": "2026-12-07T12:21:00-05:00",
+  "timestamp_mst": "2026-12-07T10:21:00-07:00",
+  "memo_path": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1688-2026-12-07.md",
+  "status": "completed",
+  "type": "post-final-approval confirmation / process-only negative-control",
+  "key_events": [
+    "Final approval of Ward v. Indyke 1:24-cv-01204-AS settlement on 2 Dec 2026 (ECF 452 Order and Final Judgment filed 4 Dec)",
+    "Court finds Estate satisfies obligations by paying $35,000,000 to Qualified Settlement Account (confirms >=40 eligible Class Members)",
+    "Objections overruled; Litigation dismissed with prejudice (except exclusions)",
+    "Supplemental notice: +25 Questionnaires/Releases, no additional opt-outs/objections (ECF 450)",
+    "30% attorneys' fees addressed (ECF 451)"
+  ],
+  "dockets": {
+    "ward_indyke_01204": "last known filing 4 Dec 2026 (ECF 452); docket updated ~6 Dec; hearing held 2 Dec 14:00 ET",
+    "nm_torrez_03543": "ongoing; 1953 Trust named; recent reassignment note 2 Dec",
+    "hofbaver_2dcir_26-2945": "interlocutory from ECF 445 still pending; parties previously noted potential defects"
+  },
+  "settlement_site": "sdnysettlementfund2026.com last stamp 5 Oct 2026; deadlines passed 23 Nov / hearing 2 Dec",
+  "gaps": [
+    "exact post-approval claimant count / ratchet confirmation",
+    "QSA funding and distribution timeline",
+    "28th accounting / residual valuation",
+    "uncharged SDNY inquiry scope",
+    "Hofbaver appeal status / Effective Date impact",
+    "NM case impact on residual distributions",
+    "08047 residual",
+    "Trust effectiveness and beneficiary payouts"
+  ],
+  "new_entities": [],
+  "next": "C1689 later 7 Dec 2026 ET or post-funding",
+  "backup_targets": ["Google Drive folder 1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer", "GitHub cantgetalonggta-png/1953-Trust-OSINT-Investigation"]
+}
