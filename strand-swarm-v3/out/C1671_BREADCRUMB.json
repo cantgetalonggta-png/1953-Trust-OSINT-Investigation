@@ -1,0 +1,11 @@
+{
+  "cycle": 1671,
+  "date": "2026-12-06",
+  "type": "post-settlement-approval negative-control",
+  "status": "process-only",
+  "key_update": "Ward v. Indyke 1:24-cv-01204-AS final settlement approval ~2 Dec 2026 (up to $35M); estate residual limited; no new entities",
+  "gaps": ["claimant count/ratchet", "28th accounting", "uncharged SDNY inquiry", "Hofbaver appeal status", "NM answers", "08047 residual"],
+  "drive_folder": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
+  "next": "C1672 later 6/7 Dec ET"
+}
