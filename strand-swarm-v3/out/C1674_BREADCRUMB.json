@@ -1,0 +1,11 @@
+{
+  "cycle": 1674,
+  "timestamp_utc": "2026-12-07T02:13:00Z",
+  "timestamp_mst": "2026-12-06T19:13:00-07:00",
+  "status": "completed",
+  "type": "post-final-approval negative-control / status update",
+  "key_event": "Final approval of up to $35M settlement entered Dec 2, 2026 by Judge Arun Subramanian in 1:24-cv-01204-AS (ECF 452 Order and Final Judgment filed Dec 4). Objections overruled. Estate to pay $35M (higher ratchet). 30% fees approved. Supplemental notice yielded +25 questionnaires. Hofbaver pro se appeal (ECF 449 / 2d Cir 26-2945) noted as frivolous/defective by parties. No new entities. Gaps unchanged: exact eligible claimant count confirmation, 28th accounting, uncharged SDNY inquiry, NM answers, 08047 residual, Hofbaver appeal status.",
+  "sources_checked": ["CourtListener 1:24-cv-01204", "settlement site", "NM 1:26-cv-03543", "media Guardian/Reuters/Al Jazeera/The Hill"],
+  "drive_folder": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "next": "C1675 later 6/7 Dec ET or on new filings"
+}
