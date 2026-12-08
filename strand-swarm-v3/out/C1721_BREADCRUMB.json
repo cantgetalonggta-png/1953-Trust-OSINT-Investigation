@@ -1,0 +1,13 @@
+{
+  "cycle": 1721,
+  "date": "2026-12-08",
+  "timestamp_utc": "2026-12-08T23:15:00Z",
+  "type": "post-final-judgment negative-control",
+  "memo": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1721-2026-12-08.md",
+  "key_update": "Final judgment ECF 452 entered 2026-12-04 in 1:24-cv-01204-AS approving settlement; fees 30% + expenses awarded. Additional 25 potential claimants from supplemental notice.",
+  "gaps": ["claimant count/ratchet", "28th accounting", "uncharged SDNY inquiry", "Hofbaver appeal 26-2945", "NM answers", "08047 residual"],
+  "new_nodes": [],
+  "next": "C1722 later 2026-12-08/09 ET",
+  "drive_folder": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation"
+}
