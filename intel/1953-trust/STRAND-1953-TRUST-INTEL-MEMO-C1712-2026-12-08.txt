@@ -1,0 +1,35 @@
+STRAND 1953 TRUST INTEL MEMO – CYCLE 1712
+
+Educational / Process-Only Negative Control – Post-Final Approval
+
+Generated: 2026-12-08 ~10:18 MST / ~12:18 ET
+Classification: Open Source Intelligence – Educational
+
+1. Executive Summary
+Cycle 1712 confirms final approval of the class-action settlement in Ward v. Indyke et al., 1:24-cv-01204-AS (S.D.N.Y.). On December 2, 2026, Judge Arun Subramanian granted final approval (ECF 452 Order and Final Judgment; ECF 451 attorneys’ fees order). The Estate of Jeffrey E. Epstein will pay $35,000,000 to the Qualified Settlement Account. Supplemental notice produced an additional 25 questionnaires/releases; no new opt-outs or objections. Jennifer Freeman’s CSAM/estate-release objections were overruled. The pro se Hofbaver appeal (ECF 449 / 2d Cir. 26-2945) predated final approval and is characterized by the parties as defective. New Mexico AG suit (1:26-cv-03543) shows only administrative reassignment activity around December 2. No new entities, no 28th accounting, and no public resolution of the uncharged SDNY inquiry. Gaps priority unchanged.
+
+2. Key Process Developments
+Ward v. Indyke (1:24-cv-01204-AS): Final approval hearing held December 2, 2026, 14:00 ET. Court certified settlement class, approved Settlement Agreement (Feb 19, 2026), Plan of Allocation, and dismissed Released Claims with prejudice. Attorneys’ fees: 30% of Global Settlement Amount plus $841,894.60 expenses (ECF 451). Court retained jurisdiction for administration. Parties’ Nov 30 joint letter (ECF 450) reported completion of supplemental social-media notice by JND Legal Administration / Simone K. Lelchuk; +25 potential Class Members; no additional opt-outs/objections.
+
+Hofbaver Appeal: Pro se Notice of Interlocutory Appeal (ECF 449, Oct 15, 2026) opened as 2d Cir. 26-2945. Parties noted it was filed on the erroneous premise that final approval had already occurred at the September 16 hearing.
+
+NM Torrez v. Indyke et al. (1:26-cv-03543): Complaint (Oct 21, 2026) names Indyke, Kahn, Estate, and 1953 Trust. Last visible activity around Dec 2, 2026: reassignment notice. Waivers of service previously executed. No answers or substantive rulings located in open sources.
+
+3. Persistent Gaps (Priority Unchanged)
+• Exact eligible Class Member count and $25M/$35M ratchet confirmation beyond the +25 supplemental submissions.
+• 28th accounting of the Estate / 1953 Trust (last public figure ~$107M as of June 30, 2026).
+• Scope and status of any uncharged SDNY inquiry into Indyke/Kahn.
+• Progress on NM answers, discovery, or injunctive relief regarding bequests.
+• Status of Hofbaver appeal post-final approval.
+• Residual activity in 1:26-cv-08047 (Jane Doe/Amy) after PHV grant.
+
+4. Nodes / Breadcrumbs Reviewed (No New Entities)
+Darren K. Indyke (co-executor, co-trustee, $50M bequest); Richard D. Kahn (co-executor, co-trustee, $25M bequest); THE 1953 TRUST (pour-over, USVI, never effective pending probate); Estate of Jeffrey E. Epstein; Allyson Ward; Sigrid S. McCawley / Boies Schiller Flexner; Jennifer Freeman / Marsh Law; Simone K. Lelchuk / JND Legal Administration; Kamila Krchova Hofbaver; Raúl Torrez / NMDOJ; Judge Arun Subramanian; Judge Matthew L. Garcia.
+
+5. Sources
+CourtListener / RECAP: ECF 450, 451, 452 in 1:24-cv-01204; NM docket 1:26-cv-03543. The Guardian (Bekiempis, Dec 2), The Straits Times / Reuters, The Hill, and contemporaneous reporting confirming final approval and $35M figure. Prior cycles’ baselines on estate value, bequests (Shuliak, Indyke, Kahn), and victim compensation history ($121M + ~$49M).
+
+6. Next Actions
+Continue post-approval monitoring for claims-administration filings, any 28th accounting, NM answer deadlines, and appellate status. Negative-control cadence remains appropriate until new primary-source filings appear. Full backup of this memo, breadcrumb, and associated artifacts to Google Drive folder STRAND_1953_TRUST_INTEL (1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer) and GitHub repository cantgetalonggta-png/1953-Trust-OSINT-Investigation.
+
+End of Cycle 1712 – Educational OSINT Memo – Process Only
