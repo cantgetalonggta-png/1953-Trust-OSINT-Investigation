@@ -1,0 +1,32 @@
+{
+  "cycle": "C1715",
+  "date": "2026-12-08",
+  "timestamp_utc": "2026-12-08T20:16:00Z",
+  "timestamp_mst": "2026-12-08T13:16:00-07:00",
+  "target": "THE 1953 TRUST",
+  "type": "post-final-approval negative-control",
+  "process_only": true,
+  "new_entities": [],
+  "new_affiliations": [],
+  "key_updates": [
+    "SDNY 1:24-cv-01204-AS final settlement approval 2 Dec 2026; Final Judgment entered 4 Dec 2026",
+    "Attorney fees 30% of Global Settlement Amount + $841,894.60 expenses awarded",
+    "Ratchet $35M/≥40 or $25M/<40 still unresolved publicly",
+    "No new USVI accounting (last 27th quarterly through 30 Jun 2026 ≈$107.6M)",
+    "NM 1:26-cv-03543 still pending no answers"
+  ],
+  "gaps_priority": [
+    "claimant count/ratchet",
+    "28th accounting",
+    "uncharged SDNY inquiry",
+    "NM answers",
+    "Hofbaver appeal residual"
+  ],
+  "sources": [
+    "CourtListener docket 1:24-cv-01204",
+    "Reuters/Guardian/The Hill 2-3 Dec 2026",
+    "PacerMonitor NM case",
+    "Prior public accountings"
+  ],
+  "next": "C1716 later 8 Dec 2026 ET or post-new-filing"
+}
