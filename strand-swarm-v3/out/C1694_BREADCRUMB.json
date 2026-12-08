@@ -1,0 +1,26 @@
+{
+  "cycle": 1694,
+  "timestamp_utc": "2026-12-08T00:20:44Z",
+  "date_et": "2026-12-07",
+  "phase": "post-final-approval negative-control",
+  "primary_case": "Ward v. Indyke 1:24-cv-01204-AS",
+  "key_events": [
+    "Final approval hearing 2026-12-02 14:00 ET",
+    "Judgment entered 2026-12-04",
+    "Fees order 30% + $841894.60",
+    "Objections overruled",
+    "Supplemental notice +25 potential members; no new opt-outs/objections"
+  ],
+  "gaps_priority": [
+    "eligible claimant count / ratchet",
+    "28th accounting",
+    "uncharged SDNY inquiry",
+    "Hofbaver 26-2945 status",
+    "NM 1:26-cv-03543 response",
+    "08047 post-16-Dec answer"
+  ],
+  "trust_status": "pour-over not yet effective; contingent bequests",
+  "estate_residual_public": "~$107M (June 2026 accounting cited)",
+  "no_new_entities": true,
+  "next_cycle": "C1695 later 7/8 Dec ET or on new ECF"
+}
