@@ -1,0 +1,12 @@
+{
+  "cycle": 1698,
+  "timestamp_utc": "2026-12-08T02:14:00Z",
+  "target": "THE 1953 TRUST",
+  "status": "post-final-approval negative-control",
+  "key_event": "ECF 452 Order and Final Judgment entered (hearing 2 Dec 2026; filed 4 Dec 2026) approving $35M Ward v. Indyke settlement; claims dismissed with prejudice",
+  "entities": ["Darren K. Indyke", "Richard D. Kahn", "THE 1953 TRUST", "Estate of Jeffrey E. Epstein", "Allyson Ward", "Raúl Torrez", "Karyna Shuliak", "Arun Subramanian"],
+  "drive_folder_id": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
+  "gaps": ["claimant count/ratchet", "28th accounting", "uncharged SDNY inquiry", "NM restraint status", "Hofbaver appeal"],
+  "next": "C1699 later 8 Dec ET"
+}
