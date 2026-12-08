@@ -1,0 +1,26 @@
+{
+  "cycle": 1717,
+  "timestamp_utc": "2026-12-08T21:17:00Z",
+  "timestamp_mst": "2026-12-08T14:17:00-07:00",
+  "status": "completed",
+  "type": "post-final-approval negative-control",
+  "memo_pdf": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1717-2026-12-08.pdf",
+  "key_events": [
+    "Ward v. Indyke 1:24-cv-01204-AS final approval granted Dec 2 2026 by Judge Subramanian",
+    "ECF 452 Order and Final Judgment (filed Dec 4); $35M payment by Estate",
+    "ECF 451 attorneys' fees 30% + expenses to BSF",
+    "Supplemental notice +25 questionnaires; no new opt-outs/objections",
+    "Hofbaver ECF 449 appeal noted as frivolous in ECF 450"
+  ],
+  "dockets": {
+    "1:24-cv-01204-AS": {"last_known_filing": "ECF 452 2026-12-04", "cl_last_updated": "~2026-12-06"},
+    "1:26-cv-03543": {"last_updated": "2026-12-07"},
+    "1:26-cv-08047": {"last_known": "~2026-12-01/02"}
+  },
+  "new_entities": [],
+  "gaps_priority": ["claimant count confirmation", "28th accounting", "uncharged SDNY inquiry", "Hofbaver appeal status", "NM answers", "post-approval distribution"],
+  "drive_folder_id": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "next": "C1718 later 8 Dec 2026 ET or post-distribution",
+  "drive_file_ids": {"pdf": "1ODfTzLWNTW2GsgEXZO1VqWMBhyaKFcpd", "json": "1W-AjOGN4qTiLOF94fYDLnfYp9IAjRf31"},
+  "github_commit": "c3aec74ec945a2918a40d1a8078cb125c0041377"
+}
