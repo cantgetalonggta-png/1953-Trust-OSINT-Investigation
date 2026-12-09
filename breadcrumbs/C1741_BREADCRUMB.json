@@ -1,0 +1,25 @@
+{
+  "cycle": 1741,
+  "date": "2026-12-09",
+  "timestamp_utc": "2026-12-09T22:15:00Z",
+  "type": "post-final-approval negative-control",
+  "status": "process-only",
+  "key_events": [
+    "Final approval Ward v. Indyke granted 2 Dec 2026",
+    "ECF 451 fees 30% + expenses",
+    "ECF 452 Order and Final Judgment entered 4 Dec 2026 confirming $35M",
+    "ECF 450 +25 questionnaires from supplemental notice"
+  ],
+  "new_entities": [],
+  "gaps": [
+    "eligible claimant count/ratchet confirmation",
+    "28th accounting",
+    "uncharged SDNY inquiry",
+    "Hofbaver appeal disposition",
+    "NM answers",
+    "08047 residual"
+  ],
+  "drive_folder": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
+  "next": "C1742 later 9/10 Dec ET"
+}
