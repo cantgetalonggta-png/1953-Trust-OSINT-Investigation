@@ -1,0 +1,26 @@
+{
+  "cycle": 1739,
+  "timestamp_utc": "2026-12-09T18:20:00Z",
+  "timestamp_mst": "2026-12-09T11:20:00-07:00",
+  "type": "post_final_judgment_negative_control",
+  "case_primary": "1:24-cv-01204-AS Ward v. Indyke",
+  "key_events": [
+    "ECF 451 (2 Dec 2026): Order granting settlement + 30% fees + $841894.60 expenses",
+    "ECF 452 (filed 4 Dec 2026, signed 2 Dec): Order and Final Judgment; class certified for settlement; objections overruled; judgment entered",
+    "ECF 450 (30 Nov): Joint status on supplemental notice complete; +25 questionnaires; Hofbaver appeal noted as defective",
+    "Media: Reuters/Guardian/Hill confirm $35M approval 2 Dec"
+  ],
+  "new_nodes": [],
+  "gaps_priority": [
+    "eligible_claimant_count_ratchet",
+    "28th_accounting_valuation",
+    "uncharged_sdny_inquiry",
+    "hofbaver_2dcir_26-2945_status",
+    "nm_1-26-cv-03543_answers",
+    "08047_residual"
+  ],
+  "drive_folder_id": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
+  "memo_path": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1739-2026-12-09.md",
+  "next_cycle": "C1740 later 9 Dec ET or 10 Dec"
+}
