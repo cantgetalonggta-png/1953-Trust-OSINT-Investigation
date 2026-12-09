@@ -1,0 +1,30 @@
+{
+  "cycle": "C1738",
+  "date": "2026-12-09",
+  "timestamp_utc": "2026-12-09T17:21:00Z",
+  "timestamp_mst": "2026-12-09T10:21:00-07:00",
+  "status": "completed",
+  "type": "post-final-judgment-process-update",
+  "memo_path": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1738-2026-12-09.md",
+  "key_nodes": [
+    "ECF 452 Order and Final Judgment entered (dated 2 Dec 2026, filed 4 Dec)",
+    "ECF 451 attorneys' fees 30% + expenses awarded",
+    "Additional 25 questionnaires/releases from supplemental notice",
+    "Estate to pay $35M to Qualified Settlement Account",
+    "Litigation dismissed with prejudice; releases effective",
+    "Hofbaver appeal (ECF 449 / 2d Cir 26-2945) post-judgment status open",
+    "NM 1:26-cv-03543 ongoing",
+    "No new named entities"
+  ],
+  "gaps": [
+    "Exact eligible claimant count / ratchet confirmation",
+    "Latest estate accounting / residual value / 28th accounting",
+    "Uncharged SDNY inquiry",
+    "Hofbaver 2d Cir status",
+    "NM answers / injunction posture",
+    "08047 residual / CSAM intersection"
+  ],
+  "drive_folder_id": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
+  "next": "C1739 later 9 Dec ET or upon docket movement"
+}
