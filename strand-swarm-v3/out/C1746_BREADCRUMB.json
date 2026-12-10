@@ -1,0 +1,29 @@
+{
+  "cycle": 1746,
+  "date": "2026-12-10",
+  "timestamp_utc": "2026-12-10T22:15:00Z",
+  "timestamp_mst": "2026-12-10T15:15:00-07:00",
+  "type": "post-final-approval negative-control",
+  "case_sdny": "1:24-cv-01204-AS (Ward v. Indyke)",
+  "case_nm": "1:26-cv-03543 (Torrez v. Indyke et al.)",
+  "final_approval": "2026-12-02 (ECF 451/452)",
+  "last_known_sdny_filing": "ECF 452 (proposed final judgment, filed 4 Dec, signed 2 Dec)",
+  "docket_last_updated_sdny": "2026-12-09",
+  "docket_last_updated_nm": "2026-12-09",
+  "settlement_site": "claim closed 23 Nov 2026; hearing held 2 Dec",
+  "hofbaver_appeal": "ECF 449 / 2d Cir 26-2945 – pending, characterized frivolous",
+  "new_entities": [],
+  "gaps": [
+    "claimant count / ratchet",
+    "28th accounting",
+    "uncharged SDNY inquiry scope",
+    "Hofbaver appeal status",
+    "NM answers",
+    "08047 residual"
+  ],
+  "hearing": "completed 2 Dec 2026 14:00 ET – final approval entered",
+  "accounting": "no 28th",
+  "inquiry": "still uncharged",
+  "drive_folder_id": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "next_cycle": "C1747 later 10/11 Dec ET or post-material movement"
+}
