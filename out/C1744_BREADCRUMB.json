@@ -1,0 +1,34 @@
+{
+  "cycle": 1744,
+  "timestamp_utc": "2026-12-10T21:15:00Z",
+  "timestamp_local": "2026-12-10 Afternoon MST",
+  "type": "post_final_approval_negative_control",
+  "target": "THE 1953 TRUST",
+  "key_events": [
+    "Final approval and Final Judgment entered 2 Dec 2026 in Ward v. Indyke / Doe 3 v. Indyke 1:24-cv-01204-AS",
+    "ECF 451: Order granting settlement + 30% fees + expenses to BSF",
+    "ECF 452: Order and Final Judgment approving $35M payment, certifying class, incorporating releases, dismissing with prejudice",
+    "Supplemental notice: +25 potential class members; no additional opt-outs/objections",
+    "Judgment specifies Estate pays $35,000,000 (higher ratchet)",
+    "USVI probate last accounting remains 27th (Apr-Jun 2026)",
+    "NM AG action still pending to block Indyke/Kahn bequests"
+  ],
+  "new_entities": [],
+  "gaps_priority": [
+    "exact eligible claimant count / $35M funding confirmation",
+    "28th quarterly accounting",
+    "residual corpus post-settlement",
+    "NM AG action status",
+    "Hofbaver appeal disposition",
+    "uncharged inquiry scope"
+  ],
+  "sources": [
+    "CourtListener ECF 451/452",
+    "Guardian/Reuters/The Hill 2-3 Dec 2026",
+    "USVI public portal",
+    "sdnysettlementfund2026.com"
+  ],
+  "drive_folder_id": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
+  "next_cycle": "C1745 later 10 Dec or 11 Dec 2026"
+}
