@@ -1,0 +1,29 @@
+{
+  "cycle": "C1749",
+  "date": "2026-12-11",
+  "utc": "2026-12-11T22:17:05Z",
+  "focus": "THE 1953 TRUST and related nodes/entities/affiliations/breadcrumbs",
+  "status": "process-only post-final-approval negative-control",
+  "key_updates": [
+    "Ward v. Indyke final approval 2 Dec 2026; ECF 451 fees + ECF 452 Final Judgment 4 Dec",
+    "Supplemental notice +25 potential Class Members; no new opt-outs/objections",
+    "NM 1:26-cv-03543 Amended Complaint 10 Dec 2026 (Judge Garcia)",
+    "Estate ~$107M as of Jun 2026 27th accounting; no 28th public; pour-over frozen",
+    "No new entities; Hofbaver appeal noted as frivolous"
+  ],
+  "gaps": [
+    "Eligible claimant count / $25M-$35M ratchet",
+    "28th quarterly accounting",
+    "Uncharged SDNY inquiry confirmation/scope",
+    "NM answers/motions",
+    "Hofbaver 2d Cir status",
+    "08047 residual / answers ~16 Dec"
+  ],
+  "artifacts": {
+    "memo_md": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1749-2026-12-11.md",
+    "breadcrumb": "artifacts/strand-swarm-v3/out/C1749_BREADCRUMB.json"
+  },
+  "drive_folder": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
+  "next": "C1750 later 11/12 Dec ET or on new filings"
+}
