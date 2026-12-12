@@ -1,0 +1,26 @@
+{
+  "cycle": 1751,
+  "date": "2026-12-12",
+  "utc": "2026-12-12T21:14:11Z",
+  "status": "completed",
+  "type": "post-final-approval negative-control",
+  "memo": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1751-2026-12-12.md",
+  "key_events": [
+    "Ward v. Indyke final approval 2 Dec 2026; ECF 452 Order and Final Judgment; Estate pays $35M",
+    "ECF 451: 30% fees + $841,894.60 expenses",
+    "ECF 450: +25 claims from supplemental notice; no new opt-outs/objections",
+    "NM 1:26-cv-03543 Amended Complaint ~10 Dec 2026",
+    "Hofbaver appeal still pending; characterized as defective"
+  ],
+  "gaps": [
+    "exact eligible claimant count / allocations",
+    "next USVI accounting (28th+)",
+    "uncharged SDNY inquiry scope",
+    "Hofbaver 2d Cir status",
+    "NM answer window",
+    "08047 residual"
+  ],
+  "drive_folder": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
+  "next": "C1752 later 12/13 Dec 2026"
+}
