@@ -1,26 +1,27 @@
 {
   "cycle": 1751,
-  "date": "2026-12-12",
-  "utc": "2026-12-12T21:14:11Z",
-  "status": "completed",
-  "type": "post-final-approval negative-control",
-  "memo": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1751-2026-12-12.md",
+  "timestamp_utc": "2026-12-12T23:16:00Z",
+  "timestamp_local_mst": "2026-12-12T16:16:00-07:00",
+  "target": "THE 1953 TRUST",
+  "status": "process-only post-final-approval",
   "key_events": [
-    "Ward v. Indyke final approval 2 Dec 2026; ECF 452 Order and Final Judgment; Estate pays $35M",
-    "ECF 451: 30% fees + $841,894.60 expenses",
-    "ECF 450: +25 claims from supplemental notice; no new opt-outs/objections",
-    "NM 1:26-cv-03543 Amended Complaint ~10 Dec 2026",
-    "Hofbaver appeal still pending; characterized as defective"
+    "Ward v. Indyke 1:24-cv-01204-AS final approval Dec 2 2026; Judgment ECF 452 ~Dec 4",
+    "Fees order ECF 451: 30% + $841k expenses to BSF",
+    "Supplemental notice +25 potential Class Members; no add'l opt-outs/objections (Nov 30 letter)",
+    "NM Torrez v. Indyke 1:26-cv-03543 Amended Complaint Dec 10; Trust/Estate/Indyke attorney notice Dec 11",
+    "Settlement site still Oct 5 stamp; claim closed Nov 23"
   ],
   "gaps": [
-    "exact eligible claimant count / allocations",
-    "next USVI accounting (28th+)",
-    "uncharged SDNY inquiry scope",
-    "Hofbaver 2d Cir status",
-    "NM answer window",
+    "claimant count / $25M-$35M ratchet",
+    "28th accounting",
+    "uncharged SDNY inquiry",
+    "Hofbaver 2d Cir 26-2945 status",
+    "NM answer window / Trust impact",
     "08047 residual"
   ],
-  "drive_folder": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "no_new_entities": true,
+  "ward_hearing": "held Dec 2 2026 14:00 ET; final approval granted",
+  "drive_folder_id": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
   "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
-  "next": "C1752 later 12/13 Dec 2026"
+  "next_cycle": "C1752 later 12/13 Dec ET or on new public filing"
 }
