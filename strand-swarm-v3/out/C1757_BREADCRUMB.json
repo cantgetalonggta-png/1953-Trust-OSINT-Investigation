@@ -1,0 +1,36 @@
+{
+  "cycle": "C1757",
+  "date": "2026-12-14",
+  "timestamp_et": "~14:15",
+  "type": "post-final-approval negative-control / node expansion",
+  "status": "process-only",
+  "key_events": [
+    "Final approval of up to $35M settlement in 1:24-cv-01204 on 2 Dec 2026",
+    "ECF 452 Order and Final Judgment filed 4 Dec 2026",
+    "Additional 25 questionnaires from supplemental notice",
+    "30% fees approved",
+    "NM 1:26-cv-03543 amended complaint 10 Dec 2026"
+  ],
+  "nodes_expanded": [
+    "THE 1953 TRUST (pour-over, 8 Aug 2019)",
+    "Karyna Shuliak ($100M package)",
+    "Darren K. Indyke ($50M + fees)",
+    "Richard D. Kahn ($25M + fees)",
+    "Mark Epstein, Ghislaine Maxwell ($10M each)",
+    "Simone K. Lelchuk / JND Fund Administrator",
+    "Torrez / NM AG suit"
+  ],
+  "gaps_priority": [
+    "eligible claimant count / $25M-$35M ratchet",
+    "latest USVI accounting (28th or subsequent)",
+    "uncharged SDNY inquiry scope",
+    "Hofbaver 2d Cir 26-2945 status",
+    "NM answer/discovery",
+    "08047 residual",
+    "Trust distributions (none confirmed)"
+  ],
+  "drive_folder_id": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
+  "next_cycle": "C1758 later 14 Dec 2026 or post-judgment monitoring",
+  "memo_path": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1757-2026-12-14.md"
+}
