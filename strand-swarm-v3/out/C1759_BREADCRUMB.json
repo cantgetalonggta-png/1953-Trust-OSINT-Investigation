@@ -1,47 +1,30 @@
 {
   "cycle": 1759,
-  "timestamp_utc": "2026-12-14T22:14:00Z",
-  "timestamp_local": "2026-12-14 15:14 MST",
-  "type": "post_final_approval_node_expansion",
-  "mission": "THE 1953 TRUST",
+  "timestamp_utc": "2026-12-14T23:18:38Z",
+  "timestamp_et": "2026-12-14T18:18:00-05:00",
+  "status": "completed",
+  "type": "post-final-approval process update",
+  "primary_docket": "1:24-cv-01204-AS (Ward/Doe 3 v. Indyke)",
   "key_events": [
-    "Final approval of Ward v. Indyke $35M class settlement granted 2 Dec 2026",
-    "ECF 450: +25 potential class members from supplemental notice; zero new opt-outs/objections",
-    "Hofbaver 2d Cir 26-2945 appeal characterized as frivolous/defective",
-    "No 28th accounting; SDNY inquiry uncharged; NM suit continues"
+    "Final approval hearing 2 Dec 2026",
+    "ECF 451 Order on fees/settlement 2 Dec",
+    "ECF 452 Order and Final Judgment filed 4 Dec 2026",
+    "Case terminated; $35M payment directed",
+    "NM 1:26-cv-03543 amended complaint 10 Dec 2026"
   ],
-  "new_nodes_expanded": [
-    "Karyna Shuliak ($100M + properties)",
-    "Darren K. Indyke ($50M)",
-    "Richard D. Kahn ($25M)",
-    "Lawrence Paul Visoski Jr. ($10M)",
-    "Ghislaine Maxwell ($10M)",
-    "Mark Epstein ($10M)",
-    "Martin Nowak ($5M)",
-    "Cecile de Jongh ($1M)",
-    "14 redacted primarily female beneficiaries (≥$73M)",
-    "Staff/operational: Rodriguez, Contrin, Fontanilla, Rogers, Toylo, Ruan, etc."
+  "gaps_priority": [
+    "eligible claimant count / ratchet confirmation",
+    "28th USVI accounting",
+    "uncharged SDNY inquiry status",
+    "Hofbaver 2d Cir 26-2945 post-judgment status",
+    "NM answers / further activity",
+    "1953 Trust funding"
   ],
-  "gaps": [
-    "Claimant count / ratchet",
-    "28th accounting",
-    "Uncharged SDNY inquiry",
-    "Hofbaver appeal status",
-    "NM case progress",
-    "Full unredacted list / distributions"
-  ],
-  "artifacts": {
-    "memo_md": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1759-2026-12-14.md",
-    "drive_folder": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
-    "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation"
+  "files": {
+    "memo_pdf": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1759-2026-12-14.pdf",
+    "breadcrumb": "artifacts/strand-swarm-v3/out/C1759_BREADCRUMB.json"
   },
-  "agent_swarm": [
-    "AGENT-ONTOLOGIST",
-    "AGENT-UPGRADER",
-    "AGENT-DISTILLER",
-    "AGENT-SYNTHESIZER",
-    "AGENT_BLOODHOUND",
-    "SUB-AGENT_BLOODHOUNDS"
-  ],
-  "next": "C1760"
+  "drive_folder_id": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
+  "next": "C1760 later 14/15 Dec 2026 ET"
 }

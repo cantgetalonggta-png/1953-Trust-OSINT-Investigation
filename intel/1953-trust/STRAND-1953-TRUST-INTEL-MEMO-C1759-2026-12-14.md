@@ -1,74 +1,31 @@
-# STRAND 1953 TRUST INTEL MEMO – Cycle 1759
-**Date:** 2026-12-14  
-**Time:** ~15:14 MST / ~22:14 UTC  
-**Type:** Post-final-approval negative-control / node expansion  
-**Permanent Mission Target:** THE 1953 TRUST (Epstein pour-over USVI trust, 8 Aug 2019)
+# STRAND 1953 TRUST INTEL MEMO — CYCLE 1759
 
-## Executive Summary
-Final approval of the Ward v. Indyke class settlement (up to $35M / $25M ratchet) was granted by Judge Arun Subramanian on 2 December 2026. Supplemental notice produced an additional 25 potential class members. Hofbaver pro se interlocutory appeal (2d Cir 26-2945) remains pending and is characterized by parties as frivolous/defective. No 28th accounting filed. SDNY inquiry remains uncharged. New Mexico AG civil action (1:26-cv-03543) continues. Beneficiary node map expanded with detailed unredacted roster from EFTA releases and investigative reconstructions.
+**Post-Final-Approval Process Update | Educational OSINT | 14 December 2026 ~18:18 ET**
 
-## Process Status (as of 14 Dec 2026)
-- **Ward v. Indyke et al., 1:24-cv-01204-AS (SDNY):** Final approval hearing held 2 Dec 2026 14:00 ET. Final approval order entered. Joint status letter ECF 450 (30 Nov 2026) confirmed supplemental social-media notice completed by JND Legal Administration / Simone K. Lelchuk; +25 potential Class Members submitted Questionnaires and Releases; zero additional opt-outs or objections.
-- **Hofbaver Appeal:** Kamila Krachova Hofbaver Notice of Interlocutory Appeal ECF 449 (15 Oct 2026) → 2d Cir 26-2945 (Doe 3 v. Indyke). Parties (ECF 450) state appeal is frivolous/defective: filer has not established Class Member status, did not object, and erroneously believed final approval occurred at 16 Sep 2026 hearing.
-- **Estate Accounting:** Last known 27th quarterly accounting (filed ~31 Jul 2026) showed ~$107.6M total assets as of 30 Jun 2026. No 28th accounting publicly docketed.
-- **New Mexico Action:** AG Torrez civil suit (District of New Mexico) against Indyke, Kahn, Estate, and 1953 Trust seeking to bar payouts and recover damages for alleged facilitation of trafficking at Zorro Ranch. Waivers of service previously executed.
-- **SDNY Inquiry:** Remains uncharged per available public reporting.
+## 1. Executive Summary
 
-## Beneficiary Node Expansion (1953 Trust – Article II Pecuniary Bequests)
-Reconstructed from EFTA00099303 / EFTA01266204 and cross-verified investigative sources (Epstein Exposed, Business Insider, EpsteinWiki, etc.). Amounts are earmarked, not guaranteed; subject to claims, taxes, probate, and creditor priority. Total itemized bequests >$350M against remaining corpus ~$100–127M.
+Cycle 1759 records the post-hearing status of the primary class settlement against the co-executors of the Epstein Estate / 1953 Trust. On 2 December 2026, U.S. District Judge Arun Subramanian granted final approval of the settlement in *Ward / Doe 3 v. Indyke*, No. 1:24-cv-01204-AS (S.D.N.Y.). The Order and Final Judgment (ECF 452) was filed 4 December 2026. The Court certified a settlement class, overruled objections, dismissed the litigation with prejudice, and directed the Estate to pay $35,000,000 into the Qualified Settlement Account. Attorneys’ fees of 30% plus expenses (~$841,895) were separately awarded (ECF 451). The docket last known filing is 9 December 2026 (updated 10 Dec). The public settlement website remains stamped October 5 and still displays pre-hearing language. No public confirmation of the exact eligible-claimant count, the 28th interim accounting, or any charging decision in the referenced SDNY inquiry has appeared. The New Mexico action (1:26-cv-03543) saw an amended complaint on 10 December. The 1953 Trust remains a pour-over vehicle not yet funded. Gaps G-priority items are unchanged except for the final-judgment status of the SDNY class case.
 
-### Primary Nodes
-1. **Karyna Shuliak** – $50M outright + $50M lifetime annuity (+ properties contingent on transfer, diamond ring, loan forgiveness). Primary beneficiary / last known girlfriend. Belarusian-born dental professional. No charges.
-2. **Darren K. Indyke** – $50M. Co-executor, co-trustee, longtime personal attorney. Debt forgiveness (Harlequin Dane, LLC / Michelle F. Saipher related).
-3. **Richard D. Kahn** – $25M. Co-executor, co-trustee, longtime accountant. Debt forgiveness (Coatue Enterprises, LLC / Lisa Kahn).
+## 2. Key Process Nodes
 
-### Operational / Staff Nodes (selected unredacted)
-- Lawrence Paul Visoski Jr. (chief pilot) – $10M
-- Ghislaine Maxwell – $10M
-- Mark Epstein (brother, in trust for children) – $10M
-- Ann Rodriguez (house manager) – $5M
-- Valdson Viera Contrin (Paris property manager) – $5M
-- Martin Nowak (Harvard PED director; misspelled Nowack) – $5M
-- Edward Roed Larsen – $5M
-- David Rogers (second pilot) – $4M
-- Bella Klein, Luciano A. Fontanilla Jr. (+ property), Perry Bard – $3M each
-- Brice Gordon – $2M
-- Multiple USVI staff (Peter St. Omer, Dupson Donissaint, Pierre Jules, Jermaine Ruan, Daphne Wallace) – $1M each
-- Cecile de Jongh (wife of former USVI Governor John de Jongh) – $1M
-- Arline M. Toylo / Carluz N. Toylo – $1M each
-- Una Pascal, Jeanne Brennan Wiebracht – $1M
-- Michelle F. Saipher (Indyke’s wife) – $3M (separate real-estate related)
+- **Ward / Doe 3 v. Indyke 1:24-cv-01204-AS**: Final approval 2 Dec 2026. ECF 451 (fees) & ECF 452 (Order & Final Judgment, filed 4 Dec). Case terminated. Class: females assaulted/abused/trafficked by Epstein 1 Jan 1995–10 Aug 2019 who had not previously released Estate/Co-Executors. Estate pays $35M. Objections overruled. Continuing jurisdiction retained for administration.
+- **SDNY Settlement Fund 2026 website**: Last updated 5 Oct 2026. Still displays 23 Nov claim/opt-out/objection deadline and 2 Dec hearing notice.
+- **Hofbaver interlocutory appeal 2d Cir. 26-2945**: Opened ~15–16 Oct 2026. Pre-final-judgment. Status post-ECF 452 not publicly confirmed in this cycle.
+- **New Mexico ex rel. Torrez v. Indyke et al. 1:26-cv-03543**: Amended complaint filed 10 Dec 2026. Targets Indyke, Kahn, Estate, and 1953 Trust.
+- **USVI probate / 28th accounting**: No public 28th interim accounting identified. Prior references ~$107M (period ending 30 Jun 2026).
+- **1953 Trust**: Still not funded. Assets remain in the Estate pending resolution of claims.
+- **Uncharged SDNY inquiry**: No public charging decision or status change identified.
 
-### Redacted Nodes
-Fourteen primarily female beneficiaries totaling ≥$73M (individual bequests $1M–$15M). DOJ redactions for victim privacy. Survival clauses and pro-rata distribution mechanics noted.
+## 3. Final Judgment Highlights (ECF 452)
 
-### Related Structures
-- Butterfly Trust (earlier instrument; overlapping beneficiaries including Shuliak, Maxwell, staff, Indyke, Kahn).
-- Loan forgiveness clauses covering ≥21 individuals/entities (including Shuliak, Fontanilla, others; some redacted).
-- Property transfers (Zorro Ranch, Little/Great St. James, Paris Avenue Foch, Palm Beach, Manhattan) largely directed toward Shuliak contingent on acceptance.
+Jurisdiction over subject matter and parties; settlement class certified; Settlement approved as fair, reasonable, and adequate; Litigation and Released Claims dismissed with prejudice (except valid opt-outs); Releases effective as of the Effective Date; Class Members bound even if they do not submit a Questionnaire/Release; Notice satisfied Rule 23, due process, and CAFA; Estate’s financial obligation satisfied by payment of $35,000,000; Judgment not an admission of liability; Court retains continuing jurisdiction; Objections overruled.
 
-## Gaps Priority (updated)
-- Eligible claimant count / $25M vs $35M ratchet post-Dec 2 approval.
-- 28th estate accounting.
-- Uncharged SDNY inquiry scope and status.
-- Hofbaver appeal disposition (2d Cir 26-2945).
-- NM answer / motion practice status.
-- Full unredacted beneficiary list and any post-death distributions.
-- Residual 08047 PHV / related Jane Doe matters.
+## 4. Priority Gaps
 
-## Agent Swarm Deployment Status
-Full autonomous deployment confirmed for this cycle:
-- AGENT-ONTOLOGIST: Node map of 41+ beneficiaries, affiliations, and control structures updated.
-- AGENT-UPGRADER: Process timeline advanced through final approval event.
-- AGENT-DISTILLER: Extracted and cross-verified bequest amounts and roles from multiple EFTA and open sources.
-- AGENT-SYNTHESIZER: Integrated court, DOJ release, and investigative reconstructions.
-- AGENT_BLOODHOUND + SUB-AGENT_BLOODHOUNDS: Targeted dorks on CourtListener RECAP, EFTA Bates, settlement administrator, NM docket, and beneficiary affiliations.
+Exact eligible claimant count confirming the $35M ratchet; public 28th (or latest) USVI interim accounting; any charging decision in the referenced SDNY inquiry; post-final-judgment status of the Hofbaver 2d Cir. appeal; answers/responses in the New Mexico action; residual activity in related dockets; any distributions from or funding of the 1953 Trust.
 
-No two agents mirrored methodologies. Independent logic maps maintained.
+## 5. Sources
 
-## Backup & Persistence
-Memo and breadcrumb to be mirrored to Google Drive folder 1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer and GitHub cantgetalonggta-png/1953-Trust-OSINT-Investigation.
+CourtListener / RECAP docket 1:24-cv-01204; ECF 451 & 452; SDNY Settlement Fund 2026 website; CourtListener 1:26-cv-03543; public reporting 2–14 Dec 2026; prior STRAND cycles through C1758. Process-only.
 
-**Next Cycle:** C1760 post-approval monitoring or upon new docket activity.  
-**Classification:** Educational OSINT. Inclusion of any name ≠ finding of liability. All data from public sources.  
-**Generated:** 2026-12-14 by multi-agent swarm under permanent mission lock.
+Next: C1760 later 14/15 Dec 2026 ET. Drive folder 1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer.
