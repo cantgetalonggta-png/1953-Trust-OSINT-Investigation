@@ -1,0 +1,10 @@
+{
+  "cycle": 1763,
+  "timestamp_utc": "2026-12-15T22:17:00Z",
+  "status": "post-final-approval negative-control",
+  "key_update": "ECF 452 Order and Final Judgment (2 Dec 2026 hearing) approving $35M Ward/Doe 3 v. Indyke settlement; ECF 451 fees 30%+expenses. +25 supplemental claimants (ECF 450). Settlement site still Oct 5 stamp. NM amended complaint 10 Dec. No 28th accounting; no trust distributions confirmed; inquiry uncharged.",
+  "gaps": ["claimant count/ratchet", "payment timeline", "28th accounting", "Hofbaver 26-2945", "NM 03543 progress", "08047 answers", "uncharged inquiry", "trust distributions"],
+  "drive_folder": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
+  "next": "C1764 later 15/16 Dec ET"
+}
