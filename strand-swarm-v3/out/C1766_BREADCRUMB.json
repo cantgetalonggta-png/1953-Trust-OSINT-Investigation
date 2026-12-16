@@ -1,0 +1,19 @@
+{
+  "cycle": 1766,
+  "date": "2026-12-16",
+  "timestamp_et": "~18:16",
+  "timestamp_mst": "~15:16",
+  "type": "post-final-approval negative-control",
+  "case_sdny": "1:24-cv-01204-AS",
+  "final_judgment_ecf": 452,
+  "settlement_amount_confirmed": 35000000,
+  "fees_percent": 30,
+  "nm_case": "1:26-cv-03543",
+  "nm_last_activity": "2026-12-15",
+  "estate_residual_approx": "107-127M",
+  "trust_status": "inactive pour-over pending probate",
+  "new_entities": [],
+  "gaps": ["claimant_count_net_distribution", "28th_accounting", "hofbaver_appeal", "torrez_nm_outcome", "uncharged_inquiry", "full_beneficiary_list", "csam_carveouts"],
+  "drive_folder_id": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "next": "C1767 later 16/17 Dec ET"
+}
