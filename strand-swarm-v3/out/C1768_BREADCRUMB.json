@@ -1,26 +1,26 @@
 {
   "cycle": 1768,
-  "timestamp_utc": "2026-12-17T21:14:00Z",
-  "timestamp_mst": "2026-12-17T14:14:00-07:00",
-  "type": "post_final_approval_negative_control",
-  "memo": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1768-2026-12-17.md",
+  "timestamp_utc": "2026-12-17T22:17:12Z",
+  "timestamp_mst": "2026-12-17T15:17:12-07:00",
+  "type": "post-final-approval negative-control",
+  "status": "process-only",
   "key_events": [
-    "Ward v. Indyke final approval ECF 451/452 2 Dec 2026 — $35M settlement",
-    "NM Torrez v. Indyke amended complaint 10 Dec 2026; MTD page limit 16 Dec",
-    "USVI 27th accounting still last public (to 30 Jun 2026 ~$107.6M)",
-    "1953 Trust residual unfunded; no beneficiary distributions",
-    "SDNY inquiry uncharged; Hofbaver appeal status unchanged"
+    "Final approval granted 2 Dec 2026 by Judge Subramanian (ECF 452 Order and Final Judgment)",
+    "Case dismissed with prejudice; Estate to fund $35M or $25M based on eligible claimant count",
+    "Settlement website still Oct 5 2026 stamp; no public claimant count",
+    "NM 1:26-cv-03543 Amended Complaint 10 Dec 2026; MTD excess-pages granted; answers pending",
+    "No new 28th accounting; no new entities"
   ],
-  "new_entities": [],
+  "docket_cl01204_last_known": "ECF 452 ~4 Dec 2026; header updated 16 Dec 2026",
   "gaps_priority": [
-    "claimant count/ratchet post-approval",
+    "eligible claimant count / ratchet",
     "28th accounting",
     "uncharged SDNY inquiry",
-    "Hofbaver 2d Cir 26-2945",
-    "NM MTD outcome",
+    "Hofbaver appeal status",
+    "NM answers / MTD",
     "08047 residual"
   ],
   "drive_folder_id": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
   "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
-  "next_cycle": "C1769 later 17 Dec 2026 ET or on new filing"
+  "next_cycle": "C1769 later 17 Dec ET or 18 Dec"
 }

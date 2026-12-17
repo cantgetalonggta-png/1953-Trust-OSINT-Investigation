@@ -1,35 +1,50 @@
-# STRAND 1953 TRUST INTEL MEMO — Cycle 1768
-**Date:** 2026-12-17 ~14:14 MST / ~21:14 UTC  
-**Type:** Post-final-approval negative-control / status update  
-**Scope:** Educational OSINT on THE 1953 TRUST (Epstein pour-over USVI trust, executed 8 Aug 2019), related litigation, estate residual, and affiliated nodes. Process-only unless new primary source.
+# STRAND-1953-TRUST-INTEL-MEMO-C1768-2026-12-17
+
+**Cycle:** 1768  
+**Date/Time:** 2026-12-17 ~15:17 MST / 22:17 UTC  
+**Classification:** Educational OSINT – Process-only negative-control post-final-approval  
+**Focus:** THE 1953 TRUST (Epstein pour-over USVI trust, 8 Aug 2019) and related nodes  
 
 ## Executive Summary
-Major milestone confirmed: Final approval of the $35 million class settlement in *Ward v. Indyke* (SDNY 1:24-cv-01204-AS) entered 2 Dec 2026 by Judge Arun Subramanian (ECF 451 fees; ECF 452 final judgment/order). Estate to fund $35M Qualified Settlement Account. Supplemental notice yielded additional claims; objections overruled. No material post-approval docket activity located as of this cycle.  
-1953 Trust remains unfunded residual pour-over vehicle. USVI probate (ST-2019-PB-00080) last public accounting is 27th (period ending 30 Jun 2026, ~$107.6M gross assets). No 28th accounting located.  
-NM *Torrez v. Indyke* (D.N.M. 1:26-cv-03543) active: amended complaint 10 Dec 2026; MTD page-limit order 16 Dec 2026. Seeks to block Indyke/Kahn bequests and recover for survivors (Zorro Ranch focus).  
-SDNY inquiry into Indyke/Kahn (WSJ 23 Sep 2026) remains uncharged per public sources. Hofbaver interlocutory appeal (ECF 449 / 2d Cir 26-2945) status unchanged.  
-No new entities, no new beneficiary distributions, no corpus funding of the Trust. Gaps priority unchanged.
+Post-deadline, post-final-approval negative-control cycle. On 2 December 2026, U.S. District Judge Arun Subramanian granted final approval to the class-action settlement in *Ward v. Indyke* / *Doe 3 v. Indyke*, No. 1:24-cv-01204-AS (S.D.N.Y.). ECF 452 (Order and Final Judgment, filed ~4 Dec 2026) dismisses the Litigation and Released Claims with prejudice. The Estate is to pay $35,000,000 (or $25,000,000 if fewer than 40 eligible Class Members) to the Qualified Settlement Account. Attorneys’ fees of 30% approved. Objections overruled. No admission of liability.  
 
-## Key Nodes & Status
-- **1953 Trust**: Revocable pour-over (restatement of Jan 2019 trust, final 8 Aug 2019). Co-trustees: Darren K. Indyke, Richard D. Kahn. Named bequests include Indyke $50M, Kahn $25M, Karyna Shuliak ~$100M (annuity + properties), others (Maxwell reported $10M, Mark Epstein, redacted). Residual only after all claims, taxes, expenses. Never funded from estate residual.
-- **Estate of Jeffrey E. Epstein (USVI ST-2019-PB-00080)**: Co-executors Indyke & Kahn. Value declined from ~$577–630M (2019) to ~$107–127M range depending on accounting date. 27th quarterly (to 30 Jun 2026) public. Investments include Valar Ventures interests. No distributions to Trust beneficiaries.
-- **Ward v. Indyke et al. (1:24-cv-01204-AS)**: Final approval 2 Dec 2026. $35M (40+ eligible class members threshold met). Class counsel 30% fee + expenses awarded. Releases of claims against Indyke/Kahn (scope of CSAM-related releases previously flagged by advocates). Settlement paid from estate resources, not personal.
-- **Raúl Torrez v. Indyke et al. (1:26-cv-03543, D.N.M.)**: Filed 21 Oct 2026. Names Indyke, Kahn, Estate, 1953 Trust. Alleges facilitation/concealment of trafficking (TVPA, NM RICO), including Zorro Ranch. Seeks injunction against bequests/payouts, damages. Waivers of service Nov 2026. Amended complaint 10 Dec 2026. MTD briefing authorized (40-page limit).
-- **SDNY Federal Inquiry**: Reported Sept 2026 (WSJ) — witness interviews and document requests re Indyke/Kahn. No charges public. Status: uncharged.
-- **Hofbaver Notice of Interlocutory Appeal (ECF 449)**: From pre-final-approval order. 2d Cir 26-2945. Parties previously characterized as premature.
-- **Other**: USVI $105M+ settlement (prior); EVCP ~$121M+ paid historically; individual settlements. Guardian/Newsmax Nov 2026 restatements of release-scope concerns (Freeman/Ruzumna clarification: CSAM-only outside class).
+Settlement website (sdnysettlementfund2026.com) still stamped “LAST UPDATED OCTOBER 5, 2026” with prior deadlines; no public post-approval claimant count or ratchet confirmation. Docket last updated 16 Dec 2026. NM case 1:26-cv-03543 has Amended Complaint (ECF 21, 10 Dec) and excess-pages orders; answers pending. No new 28th accounting located. No new entity nodes. Gaps priority unchanged.  
+
+## Process Status (as of 17 Dec 2026)
+- **CL 01204 (Ward/Doe 3):** Last known filing ECF 452 (Order and Final Judgment, signed 2 Dec 2026). Header last updated ~16 Dec 2026. Hearing held 2 Dec 2026 14:00 ET; final approval entered. Case dismissed with prejudice. Jurisdiction retained for administration.  
+- **Settlement site:** Oct 5 2026 stamp persists. Claim/opt-out/objection window closed 23 Nov 2026. No public eligible-claimant count or $25M/$35M ratchet result.  
+- **NM 1:26-cv-03543 (Torrez v. Indyke et al.):** Amended Complaint 10 Dec 2026. Waivers of service earlier (ECFs 16-19). Defendants granted leave for excess pages on joint MTD. Last activity ~16-17 Dec 2026. No answers yet.  
+- **08047 / PHV:** Prior status (PHV granted Nov 23) unchanged in available sources.  
+- **Hofbaver interlocutory appeal (ECF 449 / 2d Cir 26-2945):** No new status located; previously characterized by parties as potentially frivolous/defective.  
+- **Estate accounting:** Most recent public figures remain mid-2026 (~$107-127M assets). No 28th accounting surfaced. Valar Ventures positions still noted as maturing.  
+
+## Nodes / Breadcrumbs
+No new individual separate node entity affiliations located this cycle. Existing core nodes remain:  
+- Darren K. Indyke (co-executor, co-trustee, $50M bequest)  
+- Richard D. Kahn (co-executor, co-trustee, $25M bequest)  
+- Karyna Shuliak (primary beneficiary, annuity + outright)  
+- Ghislaine Maxwell / Mark Epstein (reported bequests)  
+- Raúl Torrez / State of New Mexico (civil claims against Indyke, Kahn, Estate, 1953 Trust)  
+- Simone K. Lelchuk (Fund Administrator)  
+- Sigrid S. McCawley / Boies Schiller Flexner (class counsel)  
+- Daniel Weiner / Daniel Ruzumna (defense counsel)  
+- Judge Arun Subramanian (S.D.N.Y.)  
+- Judge Matthew L. Garcia (D.N.M.)  
+
+1953 Trust remains pour-over vehicle; never fully taken effect pending claims resolution.  
 
 ## Gaps (Priority Unchanged)
-- Post-deadline / post-approval eligible claimant count and final $25M/$35M ratchet confirmation details.
-- 28th (or subsequent) USVI interim/quarterly accounting.
-- Uncharged SDNY inquiry scope, status, any charging decision.
-- Hofbaver / 2d Cir 26-2945 status and effect (if any) on final judgment.
-- NM answer / MTD outcome window.
-- Any residual 08047 PHV or related residual issues.
-- Whether any residual assets have been or will be poured into the 1953 Trust.
+- G-xx: Post-deadline eligible claimant count and $25M/$35M ratchet determination  
+- 28th (or subsequent) estate accounting  
+- Uncharged SDNY inquiry scope (if any)  
+- Hofbaver appeal status / disposition  
+- NM answers / MTD outcome and any stay on bequests  
+- Residual 08047 / other PHV or related matters  
+- Liquidation timing of Valar Ventures and other residual assets  
 
-## Process Notes
-Negative-control cycle. Public dockets, settlement reporting, estate accounting trail, and secondary restatements checked. No new primary nodes or material corpus movement. All findings educational OSINT only; no legal advice.
+## Adjacent Notes
+Multiple outlets (Reuters, Guardian, The Hill, NewsNation, etc.) reported the 2 Dec final approval. Estate continues to fund the settlement; Indyke/Kahn deny knowledge/facilitation. No criminal charges.  
 
-**Next:** C1769 later 17 Dec 2026 or post-any new filing.  
-**Backups:** This memo + breadcrumb to Drive folder 1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer and GitHub cantgetalonggta-png/1953-Trust-OSINT-Investigation.
+**Next:** C1769 later 17 Dec ET or 18 Dec. Continue process-only monitoring of docket, settlement administrator updates, NM case, and any accounting filings.  
+
+*All findings educational OSINT only. No new entities this cycle.*
