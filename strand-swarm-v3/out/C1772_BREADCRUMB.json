@@ -1,0 +1,30 @@
+{
+  "cycle": 1772,
+  "timestamp_utc": "2026-12-18T23:17:49Z",
+  "type": "post-final-judgment-negative-control",
+  "target": "THE 1953 TRUST",
+  "sdny_class": {
+    "case": "1:24-cv-01204 Doe 3 / Ward v. Indyke",
+    "final_approval": "2026-12-02",
+    "judgment_ecf": 452,
+    "fees_ecf": 451,
+    "last_known_filing": "2026-12-16",
+    "settlement_amount_ratchet": "35M if >=40 eligible else 25M",
+    "fees": "30% + 841894.60 expenses"
+  },
+  "nm_ag": {
+    "case": "1:26-cv-03543 Torrez v. Indyke et al.",
+    "amended_complaint": "2026-12-10",
+    "extension_motion": "2026-12-17",
+    "defendants_include": ["Indyke", "Kahn", "Estate", "1953 Trust"]
+  },
+  "gaps": [
+    "claimant_count_ratchet",
+    "28th_accounting",
+    "uncharged_sdny_inquiry",
+    "hofbaver_appeal",
+    "nm_answer_window"
+  ],
+  "new_entities": [],
+  "next": "C1773"
+}
