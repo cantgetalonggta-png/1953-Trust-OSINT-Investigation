@@ -1,0 +1,15 @@
+{
+  "cycle": 1771,
+  "date": "2026-12-18",
+  "type": "post-settlement-approval + EFTA-II update",
+  "key_events": [
+    "Ward v. Indyke final approval ECF 451/452 on 2 Dec 2026",
+    "EFTA II veto override 17-18 Dec 2026; survivor DOJ suits filed",
+    "NM Torrez v. Indyke amended complaint 10 Dec; answer extension 17 Dec"
+  ],
+  "entities": ["1953 Trust", "Darren K. Indyke", "Richard D. Kahn", "Karyna Shuliak", "Ghislaine Maxwell", "Mark Epstein"],
+  "status": "Trust non-effective; settlement approved; estate residual shortfall",
+  "drive_folder": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
+  "next": "C1772 monitor NM/EFTA/accounting"
+}
