@@ -1,0 +1,12 @@
+{
+  "cycle": "C1789",
+  "timestamp_utc": "2026-12-23T02:15:50Z",
+  "target": "THE 1953 TRUST",
+  "status": "process-only post-settlement negative-control",
+  "key_update": "Ward/Doe 3 v. Indyke final judgment entered 4 Dec 2026 (ECF 452); case terminated; $25-35M class settlement approved",
+  "nodes_added": 0,
+  "gaps_priority": ["claimant count/ratchet", "latest probate accounting", "uncharged SDNY inquiry", "redacted beneficiaries", "actual distributions"],
+  "drive_folder": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
+  "memo_path": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1789-2026-12-22.md"
+}
