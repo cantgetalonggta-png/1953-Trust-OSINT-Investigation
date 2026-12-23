@@ -1,0 +1,28 @@
+{
+  "cycle": 1787,
+  "date": "2026-12-22",
+  "timestamp_utc": "2026-12-23T01:16:00Z",
+  "target": "THE 1953 TRUST",
+  "status": "post-final-approval process-only with material judgment and access-motion developments",
+  "key_events": [
+    "Final Judgment ECF 452 entered 4 Dec 2026 (hearing 2 Dec); $35M estate payment (ratchet >40 claimants)",
+    "Case terminated; releases include 1953 Trust",
+    "Michael Tracey pro se motion for limited intervention/public access to Fund Administrator records (≈ECF 455, 14 Dec); responses due 18 Jan 2027 (ECF 459)",
+    "NM 1:26-cv-03543 amended complaint 10 Dec; defendants extension motion",
+    "Settlement site still Oct 5 stamp; no 28th accounting"
+  ],
+  "gaps_priority": [
+    "Tracey motion resolution / eligibility methodology records",
+    "28th USVI quarterly accounting",
+    "NM 03543 answer/MTD and bequest relief",
+    "$35M funding and disbursement status",
+    "Hofbaver 26-2945 post-judgment disposition",
+    "uncharged SDNY inquiry residual",
+    "settlement site update"
+  ],
+  "nodes_new": [],
+  "memo_path": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1787-2026-12-22.md",
+  "drive_folder_id": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
+  "next_cycle": "C1788 later 22/23 Dec ET or post-18 Jan 2027"
+}
