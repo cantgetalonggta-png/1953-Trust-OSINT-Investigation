@@ -1,13 +1,28 @@
 {
   "cycle": 1790,
   "date": "2026-12-23",
-  "type": "post-final-approval residual monitoring",
-  "case_terminated": "2026-12-04",
-  "final_approval": "2026-12-02 (ECF 451)",
-  "last_filing": "2026-12-22",
-  "new_node": "Michael Tracey pro se intervention motion for settlement records access (ECF ~455); responses due 2027-01-18",
-  "gaps": ["claimant count/ratchet", "estate accounting", "Tracey motion", "Hofbaver appeal status", "NM answers", "uncharged inquiry"],
-  "drive_folder": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
-  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
-  "next": "C1791 later 23/24 Dec or post-18 Jan 2027"
+  "timestamp_et": "~19:13 MST / 21:13 ET approx",
+  "type": "post-final-approval negative-control",
+  "memo": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1790-2026-12-23.pdf",
+  "key_updates": [
+    "Ward v. Indyke 1:24-cv-01204-AS final approval granted Dec 2 2026 (ECF 451); case terminated Dec 4 2026 (ECF 452 judgment)",
+    "Last known filing Dec 22 2026",
+    "Supplemental notice +25 potential class members; prior >80 claims / 64 eligible consistent with $35M ratchet",
+    "30% attorneys fees approved",
+    "Michael Tracey pro se motion for limited intervention/public access (~ECF 455 mid-Dec)",
+    "NM Torrez v. Indyke 1:26-cv-03543 active; answer deadline extended to Jan 11 2027"
+  ],
+  "new_entities": [],
+  "gaps_priority": [
+    "exact eligible claimant count / $25M-$35M ratchet confirmation",
+    "28th accounting / residual corpus",
+    "uncharged SDNY inquiry scope",
+    "Hofbaver appeal status (2d Cir 26-2945)",
+    "NM answers / MTD window",
+    "08047 residual"
+  ],
+  "hearing_status": "Dec 2 2026 final approval hearing completed; case terminated",
+  "accounting": "no 28th public",
+  "inquiry": "still uncharged",
+  "next": "C1791 later 23/24 Dec ET"
 }
