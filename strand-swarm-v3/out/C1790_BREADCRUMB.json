@@ -1,0 +1,13 @@
+{
+  "cycle": 1790,
+  "date": "2026-12-23",
+  "type": "post-final-approval residual monitoring",
+  "case_terminated": "2026-12-04",
+  "final_approval": "2026-12-02 (ECF 451)",
+  "last_filing": "2026-12-22",
+  "new_node": "Michael Tracey pro se intervention motion for settlement records access (ECF ~455); responses due 2027-01-18",
+  "gaps": ["claimant count/ratchet", "estate accounting", "Tracey motion", "Hofbaver appeal status", "NM answers", "uncharged inquiry"],
+  "drive_folder": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
+  "next": "C1791 later 23/24 Dec or post-18 Jan 2027"
+}
