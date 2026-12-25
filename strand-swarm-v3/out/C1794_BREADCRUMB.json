@@ -1,28 +1,18 @@
 {
   "cycle": 1794,
-  "timestamp_utc": "2026-12-25T01:20:00Z",
-  "timestamp_mst": "2026-12-24T18:20:00-07:00",
-  "target": "THE 1953 TRUST",
-  "status": "process-only post-final-approval negative control",
-  "key_events": [
-    "ECF 451 2026-12-02: final approval of settlement + 30% fees + $841894.60 expenses",
-    "Case terminated 2026-12-04",
-    "Judgment entered ECF 452",
-    "Last known filing ECF 460 Letter 2026-12-22",
-    "Supplemental notice +25 claims, no new opt-outs/objections",
-    "Global Settlement Amount $35M (ratchet triggered)"
-  ],
-  "new_entities": [],
-  "gaps_priority": [
-    "final eligible claimant count / allocation",
-    "28th+ accounting USVI",
-    "uncharged SDNY inquiry",
-    "Hofbaver 2d Cir 26-2945 status",
-    "NM 1:26-cv-03543 progress",
-    "Tracey intervention eligibility methodology records"
-  ],
-  "drive_folder_id": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "date": "2026-12-24",
+  "time_et": "~21:14",
+  "time_mst": "~19:14",
+  "time_utc": "2026-12-25T02:14:00Z",
+  "type": "post-final-approval negative-control",
+  "process_only": true,
+  "new_entities": false,
+  "ward_status": "final approval granted Dec 2 2026; terminated Dec 4; up to $35M settlement",
+  "nm_status": "1:26-cv-03543 active; amended Dec 10; answer by Jan 11 2027",
+  "estate_residual": "~$107.6M as of June 30 2026 (27th accounting); reports $107-127M",
+  "trust_effective": false,
+  "gaps_priority": ["claimant count/ratchet", "28th accounting", "uncharged SDNY inquiry", "Hofbaver appeal", "NM answers", "residual post-funding", "unredacted beneficiaries", "EFTA II"],
+  "drive_folder": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
   "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
-  "memo_path": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1794-2026-12-24.md",
-  "next": "C1795 later 24/25 Dec or on residual activity"
+  "next": "C1795 later 24/25 Dec ET or post-holiday"
 }
