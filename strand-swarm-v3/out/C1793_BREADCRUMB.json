@@ -1,0 +1,38 @@
+{
+  "cycle": 1793,
+  "timestamp_utc": "2026-12-25T00:20:00Z",
+  "timestamp_mst": "2026-12-24T17:20:00-07:00",
+  "mission": "THE 1953 TRUST",
+  "status": "post-final-judgment update",
+  "key_docket_updates": {
+    "ward_doe3_01204": {
+      "terminated": "2026-12-04",
+      "final_judgment_ecf": 452,
+      "fees_order_ecf": 451,
+      "hearing": "2026-12-02",
+      "additional_questionnaires": 25,
+      "last_known_filing_approx": "2026-12-22"
+    },
+    "doe_08047": {
+      "mtd_deadline": "2027-01-18",
+      "discovery": "stayed"
+    },
+    "nm_03543": {
+      "answer_deadline": "2027-01-11",
+      "fac_filed": "2026-12-10"
+    }
+  },
+  "gaps": [
+    "claimant_count_ratchet",
+    "28th_accounting",
+    "uncharged_sdny_inquiry",
+    "hofbaver_appeal_post_judgment",
+    "tracey_intervention",
+    "nm_answer_content"
+  ],
+  "artifacts": {
+    "memo_md": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1793-2026-12-24.md",
+    "drive_folder": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+    "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation"
+  }
+}
