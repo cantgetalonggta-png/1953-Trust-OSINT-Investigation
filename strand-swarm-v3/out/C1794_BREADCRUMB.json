@@ -1,18 +1,35 @@
 {
-  "cycle": 1794,
-  "date": "2026-12-24",
-  "time_et": "~21:14",
-  "time_mst": "~19:14",
-  "time_utc": "2026-12-25T02:14:00Z",
-  "type": "post-final-approval negative-control",
-  "process_only": true,
-  "new_entities": false,
-  "ward_status": "final approval granted Dec 2 2026; terminated Dec 4; up to $35M settlement",
-  "nm_status": "1:26-cv-03543 active; amended Dec 10; answer by Jan 11 2027",
-  "estate_residual": "~$107.6M as of June 30 2026 (27th accounting); reports $107-127M",
-  "trust_effective": false,
-  "gaps_priority": ["claimant count/ratchet", "28th accounting", "uncharged SDNY inquiry", "Hofbaver appeal", "NM answers", "residual post-funding", "unredacted beneficiaries", "EFTA II"],
-  "drive_folder": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
-  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation",
-  "next": "C1795 later 24/25 Dec ET or post-holiday"
+  "cycle": "C1794",
+  "date": "2026-12-25",
+  "timestamp_utc": "2026-12-26T01:22:00Z",
+  "timestamp_mst": "2026-12-25T18:22:00-07:00",
+  "status": "completed",
+  "type": "post-final-approval negative-control / residual mapping",
+  "key_findings": {
+    "ward_doe3_terminated": "2026-12-04",
+    "final_judgment_ecf": 452,
+    "fees_order_ecf": 451,
+    "settlement_tier": "$35M (>40 qualifying applicants per Lelchuk)",
+    "tracey_intervention": "ECF ~455, responses due 2027-01-18",
+    "nm_answer_due": "2027-01-11",
+    "estate_last_accounting": "~$107.6M as of 2026-06-30 (27th quarterly)",
+    "no_new_entities": true
+  },
+  "gaps_priority": [
+    "final eligible count / allocation methodology (Tracey)",
+    "28th accounting / residual post-$35M",
+    "uncharged inquiry scope",
+    "Hofbaver appeal status",
+    "NM answer/motions",
+    "08047 residual",
+    "pour-over / liquidation timing"
+  ],
+  "artifacts": {
+    "memo_md": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1794-2026-12-25.md",
+    "memo_pdf": "artifacts/intel/1953-trust/STRAND-1953-TRUST-INTEL-MEMO-C1794-2026-12-25.pdf",
+    "breadcrumb": "artifacts/strand-swarm-v3/out/C1794_BREADCRUMB.json"
+  },
+  "next": "C1795 later 25/26 Dec ET or post-Tracey/NM windows",
+  "drive_folder_id": "1U8cbOp4zeCVuw5Hlv1kUylWIL_SwgLer",
+  "github_repo": "cantgetalonggta-png/1953-Trust-OSINT-Investigation"
 }
